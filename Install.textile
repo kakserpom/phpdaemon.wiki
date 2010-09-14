@@ -1,0 +1,55 @@
+= Installing phpDaemon=
+== Step 1. Download. ==
+
+Unpack the archive to destination folder or grub svn: 
+{{{
+$ tar xzf phpdaemon*.tar.gz
+}}}
+or 
+{{{
+$ svn checkout http://phpdaemon.googlecode.com/svn/trunk/ $path
+}}}
+
+Note that $path must be replaced with path you like to install phpDaemon. 
+
+== Step 2. Install. ==
+{{{
+$ chmod +x $path/bin/phpdaemon
+}}}
+
+Make sure that /usr/bin/php linked to PHP 5 CLI. 
+
+Make sure that PHP >= 5.3 compiled with '--enable-pcntl' '--enable-shmop' '--enable-sockets'. 
+{{{
+$ pecl install libevent
+$ ln -s $path/bin/phpdaemon /usr/bin/phpd
+$ phpd start
+}}}
+
+WARNING: if the current version of pecl-libevent is 0.0.2, you should install it from source:
+{{{
+$ svn checkout http://svn.php.net/repository/pecl/libevent/trunk/ libevent
+$ cd libevent/
+$ phpize
+$ ./configure
+$ make
+$ make install
+}}}
+
+Now it should be running if no troubles hapenned. 
+
+It's recommended to install 'proctitle' from PECL. 
+{{{
+$ pecl install proctitle
+}}}
+
+Then add "extension=proctitle.so" if you wish. 
+== Step 3. Configure web-server (if necessary). ==
+
+Imho, the best way is NGINX (http://wiki.nginx.org/Main), but you can use any web-server that supports FastCGI, e.g. lighttpd. 
+
+To use nginx, install it as described at http://wiki.nginx.org/NginxInstall. 
+
+Then, configure your Server in nginx and set up necessary Location with FastCGI upstream as described at http://wiki.nginx.org/NginxHttpFcgiModule 
+
+Open your location in web-browser and check it. You're seeing example page if everything is OK.
