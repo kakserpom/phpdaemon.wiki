@@ -27,11 +27,11 @@ $ phpd start
 
 WARNING: if the current version of pecl-libevent is 0.0.2, you should install it from source:
 
-bc. $ svn checkout http://svn.php.net/repository/pecl/libevent/trunk/ libevent
-$ cd libevent/
-$ phpize
-$ ./configure
-$ make
+bc. svn checkout http://svn.php.net/repository/pecl/libevent/trunk/ libevent
+cd libevent/
+phpize
+./configure
+make
 $ make install
 
 
@@ -39,7 +39,7 @@ Now it should be running if no troubles hapenned.
 
 It's recommended to install 'proctitle' from PECL. 
 
-bc. $ pecl install proctitle
+bc. pecl install proctitle
 
 Then add "extension=proctitle.so" if you wish. 
 
