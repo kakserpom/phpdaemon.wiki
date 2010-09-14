@@ -9,4 +9,4 @@ Coming later:
 - Assigning clients to workers (?)
 - CGI keep-alive
 - GearmanNode (communication with gearmand?)
-- Client for Voldermort (?)
+- Client for Voldemort (?)
