@@ -1,4 +1,5 @@
 h1. Installing phpDaemon
+
 h3. Step 1. Download.
 
 Unpack the archive to destination folder or grub svn: 
@@ -12,6 +13,7 @@ bc. $ svn checkout http://phpdaemon.googlecode.com/svn/trunk/ $path
 Note that $path must be replaced with path you like to install phpDaemon. 
 
 h3. Step 2. Install.
+
 bc. $ chmod +x $path/bin/phpdaemon
 
 Make sure that /usr/bin/php linked to PHP 5 CLI. 
@@ -33,12 +35,10 @@ $ make install
 Now it should be running if no troubles hapenned. 
 
 It's recommended to install 'proctitle' from PECL. 
-{{{
-$ pecl install proctitle
-}}}
+bc. $ pecl install proctitle
 
 Then add "extension=proctitle.so" if you wish. 
-== Step 3. Configure web-server (if necessary). ==
+h3. Step 3. Configure web-server (if necessary).
 
 Imho, the best way is NGINX (http://wiki.nginx.org/Main), but you can use any web-server that supports FastCGI, e.g. lighttpd. 
 
