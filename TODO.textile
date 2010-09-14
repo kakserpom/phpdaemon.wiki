@@ -2,6 +2,7 @@
 
 Coming soon (one or several days):
 - Fix network DoS.
+- create_function cache.
 - Redis client.
 - Max. conn. in mysql/postgres/memcache
 - SharedObject for WebSocket. 
