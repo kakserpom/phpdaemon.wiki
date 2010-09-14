@@ -1,7 +1,7 @@
 *Sorted by descending priority:*
 
 Coming soon (one or several days):
-- Advanced adaptive WebSocket connector that switches between native WebSocket, Flash connector and two types of COMET.
+
 
 Coming later:
 - Max. conn. in mysql/postgres/memcache
