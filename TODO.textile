@@ -1,7 +1,8 @@
 *Sorted by descending priority:*
 
 Coming soon (one or several days):
-
+- Opera "Server Events" support for WebSocketConnection.
+- SharedObject for WebSocket. 
 
 Coming later:
 - Max. conn. in mysql/postgres/memcache
