@@ -109,7 +109,7 @@ __*Рекомендуется установить proctitle*__
 Установка самого phpDaemon
 <span style="color: green">
 cd /usr/local
-git clone http://github.com/kakserpom/phpdaemon.git
+git clone git://github.com/kakserpom/phpdaemon.git
 </span><span style="color: green">
 chmod +x phpdaemon/bin/phpdaemon
 ln -s /usr/local/phpdaemon/bin/phpdaemon /usr/bin/phpd
