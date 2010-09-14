@@ -13,7 +13,8 @@ bc. class Example_Interval extends Request
 {
  public function run()
  {
-  Daemon::log(__CLASS__.' invoked at '.date('r')); // выводим тестовое отладочное сообщение в качестве демонстрации
+  Daemon::log(__CLASS__.' invoked at '.date('r')); /* выводим тестовое отладочное
+                              сообщение в качестве демонстрации */
   $this->sleep(10); // засыпаем на 10 секунд.
  }
 }
