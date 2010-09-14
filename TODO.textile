@@ -1,0 +1,9 @@
+cgi maxproc
+распределение клиентов по воркерам
+расширенный статус
+CGI-keepalive
+доработать парсер времени в конфиге
+AsyncHttpStream
+AsyncFFmpeg
+GearmanApp
+WebSocketPipe
