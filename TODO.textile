@@ -8,5 +8,4 @@ Coming later:
 - CGI max. proc.
 - Assigning clients to workers (?)
 - CGI keep-alive
-- GearmanNode (communication with gearmand?)
 - Client for Voldemort (?)
