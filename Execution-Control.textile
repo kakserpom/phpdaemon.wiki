@@ -1,18 +1,20 @@
 List of SYSCTL and command-line options. 
 
-= Stop daemon =
+h3. Stop daemon
+
  * SYSCTL: SIGINT, SIGTERM, SIGQUIT 
  * Command-line: phpd stop 
 
-= Reload configuration =
+h3. Reload configuration
+
  * SYSCTL: SIGHUP 
  * Command-line: phpd update 
 
-= Reopen log files =
+h3. Reopen log files
  * SYSCTL: SIGUSR1 
  * Command-line: phpd reopenlog 
 
-= Graceful restart =
+h3. Graceful restart
 Restarts each worker when they go idle. 
  * SYSCTL: SIGUSR2 
  * Command-line: phpd reload
