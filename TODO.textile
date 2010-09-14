@@ -7,3 +7,4 @@ AsyncHttpStream
 AsyncFFmpeg
 GearmanApp
 WebSocketPipe
+PostgreSQLClient
