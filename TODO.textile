@@ -8,3 +8,4 @@ AsyncFFmpeg
 GearmanApp
 WebSocketPipe
 подумать над ограничением коннектов в mysql/postgres/memcache
+WebSocketOverCOMET
