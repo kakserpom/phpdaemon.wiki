@@ -22,30 +22,12 @@ bc. pecl install libevent
 ln -s $path/bin/phpdaemon /usr/bin/phpd
 phpd start
 
-WARNING: if the current version of pecl-libevent is 0.0.2, you should install it from source:
-
-bc. svn checkout http://svn.php.net/repository/pecl/libevent/trunk/ libevent
-cd libevent/
-phpize
-./configure
-make
-$ make install
-
-
 Now it should be running if no troubles hapenned. 
 
-It's recommended to install 'proctitle' from PECL. 
+We recommend to install 'proctitle' from PECL (this extension allows to set human-readable titles of processes). 
 
 bc. pecl install proctitle
 
-Then add "extension=proctitle.so" if you wish. 
+Don't forget to make sure that lines like  "extension=proctitle.so" is added to your php.ini.
 
-h3. Step 3. Configure web-server (if necessary).
-
-Imho, the best way is NGINX (http://wiki.nginx.org/Main), but you can use any web-server that supports FastCGI, e.g. lighttpd. 
-
-To use nginx, install it as described at http://wiki.nginx.org/NginxInstall. 
-
-Then, configure your Server in nginx and set up necessary Location with FastCGI upstream as described at http://wiki.nginx.org/NginxHttpFcgiModule 
-
-Open your location in web-browser and check it. You're seeing example page if everything is OK.
+That's it.
