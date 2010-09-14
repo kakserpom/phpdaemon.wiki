@@ -42,6 +42,7 @@ It's recommended to install 'proctitle' from PECL.
 bc. $ pecl install proctitle
 
 Then add "extension=proctitle.so" if you wish. 
+
 h3. Step 3. Configure web-server (if necessary).
 
 Imho, the best way is NGINX (http://wiki.nginx.org/Main), but you can use any web-server that supports FastCGI, e.g. lighttpd. 
