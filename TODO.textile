@@ -7,5 +7,6 @@ AsyncHttpStream
 AsyncFFmpeg
 GearmanApp
 WebSocketPipe
-PostgreSQLClient
 подумать над ограничением коннектов в mysql/postgres/memcache
+прямое чтение без буфера (возможность)
+методы lockRead/unlockRead приостановки чтения
