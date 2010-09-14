@@ -1,4 +1,4 @@
-= phpDaemon high load issues =
+h1. phpDaemon high load issues
 
 phpDaemon: 
  * increase number of workers: 
