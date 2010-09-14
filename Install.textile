@@ -1,6 +1,6 @@
 h3. Step 1. Download.
 
-Unpack the archive to destination folder or grub svn: 
+Unpack the archive to destination folder or grub repository: 
 
 bc. tar xzf phpdaemon*.tar.gz
 
