@@ -1,4 +1,4 @@
-*TODO Sorted by descending priority:*
+*Sorted by descending priority:*
 
 Coming soon (one or several days):
 - HTTP-server should pass websocket-connections to WebSocketServer
