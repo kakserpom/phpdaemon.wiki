@@ -1,0 +1,53 @@
+= Configure default application =
+
+After you are done with [Install installation] and sample web-page is available, you may proceed.
+
+Look at appResolver.php, it contains a standard Application Resolver which is responsible for initializing Application Instances.
+
+When using standard Application Resolver put yourapplication.php file into applications directory. You may want to create your own application, based on the sample applications provided in applications directory. See Application Development section for detailed information on developing your own apps.
+
+In first place, you have to make yourapplication.php a default application. You can do it in one of the following ways:
+
+ * either edit defaultApp property in appResolver.php
+ * or make webserver pass APPNAME parameter set to yourapplication:
+  *for nginx set fastcgi_param APPNAME "yourapplication"; option (see also http://wiki.nginx.org/NginxHttpFcgiModule)
+
+= Options =
+You can set these options using phpdaemon.conf.php and override it using command-line like this: --max-workers=1 .
+
+|| *option* || *type* || *default value* || *description* ||
+|| listen || string || 127.0.0.1,unix:/tmp/phpdaemon.sock || Values are delimited with comma. Allowed formats: 1.2.3.4[:65535] or unix:/path/to/file ||
+|| listen-port || integer || 9000 || Default port ||
+|| allowed-clients || string || 127.0.0.1 || IP allowed to make requests. CIDR-masks are supported ||
+|| max-requests || number || 1k	|| Maximum number of requests the worker will serve before restart. 0 - infinite.||
+|| max-memory-usage || size || 0b || Permitted maximum amount of allocated memory. Worker will restart if application consumed more memory by the end of request. ||
+|| max-idle || time || 0s || Worker will restart when idle for more than max-idle ||
+|| expose.|| boolean || 1 || Enable X-Powered-By header with FastCGI version ||
+|| pid-file || string || /var/run/phpdaemon.pid || Path to pid-file. Make sure write access is available. ||
+|| config-file || string || dir_of_phpdaemon/conf/phpdaemon.conf.php || Path to configuration file. ||
+|| chroot || string || / || Change root for application. ||
+|| cwd || string || . || Change current working directory for application. ||
+|| path	|| string || || Path to Application Resolver.||
+|| start-workers || number || 20 || Number of workers to be created on startup.||
+|| min-workers || number || 20 || Minimum number of workers.||
+|| max-workers || number || 80 || Maximum number of workers.||
+|| min-spare-workers || number || 20 || Minimum number of spare workers: phpDaemon will spawn extra workers when amount of web-server requests increases, to keep enough spare workers at the specifed level. Top-limited by max-workers.||
+|| max-spare-workers || number || 20 || Maximum number of spare workers: phpDaemon will shutdown extra workers when amount of requests reduces, but will keep number of spare workers equal to the specified level.||
+|| ob-filter-auto || boolean || 1 || Enable default ob_ filter. ||
+|| log-storage || string || /var/log/phpdaemon-%DATE=d.m.Y%.log || Path to log file. Metatag DATE is supported. ||
+|| logging || number || 1 || Log level. ||
+|| user || string || null || Username for workers. Set it to secure username, DO NOT USE root.||
+|| group || string || null || Groupname for workers. Set it to secure groupname, DO NOT USE root.||
+|| keep-alive || time || 0s || Idle timeout before closing keep-alive connection. WARNING: When setting value other than 0, be aware that nginx and some other web-servers DO NOT SUPPORT keep-alive connections with FastCGI backends. ||
+|| auto-read-body-file || boolean || 1 || Automatically detects FastCGI parameter REQUEST_BODY_FILE, request body will be read from file created by web-server. ||
+|| ipc-wstate || string	|| /var/run/phpdaemon-wstate.ipc || Path to IPC file. Write access required. ||
+|| auto-gc || number || 1 || Enable garbage collector after each auto-gc number of requests. 0 disables garbage collector.||
+|| mpm-delay || time || 1s || Time period for calling Multi-Process Manager. MPM is responsible for spawning/shutting down workers according to min-spare-workers/max-spare-workers options.||
+|| log-signals || boolean || 0 || DEBUG: Enable logging of SYSCTL signals.||
+|| log-fastcgi-records || boolean || 0 || DEBUG: Enable logging of FastCGI requests.||
+|| chunk-size || size || 8k || Maximum size of response chunk passed to webserver. Pay attention to it if webserver has a small buffer size.||
+|| max-concurrent-requests-per-worker || number || 1000 || Number of concurent requests that can be handled by a single worker. WARNING: If set to more than 1, it may increase number of responses server, but failed worker (on syntax error or similar) may lead to more than 1 failed request at once.||
+|| sendfile || boolean || 0 || When turned on, response body is written into temporary file. The name of temporary file is passed to webserver with X-Sendfile header. This behaviour is supported by lighttpd. FastCGI parameter DONT_USE_SENDFILE deactives the option even if set to 1.||
+|| sendfile-dir || string || /dev/shm || Path to store temporary files.||
+|| sendfile-prefix || string || fcgi- || Temporary files prefix.||
+|| sendfile-only-by-command || boolean || 0 || If sendfile is 1, enable sendfile behaviour only by FastCGI parameter USE_SENDFILE.||
