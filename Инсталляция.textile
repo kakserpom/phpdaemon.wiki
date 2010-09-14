@@ -1,0 +1,110 @@
+*Инсталляция и запуск phpDaemon*
+
+Для работы phpDaemon нам потребуются:
+
+- Непосредственно сам phpDaemon
+- libevent (Библиотека передачи событий)
+- php >=5.3 (Интерпретатор php)
+
+*Установка и конфигурация php*
+
+Версия интерпретатора php, с которой будет работать phpDaemon, должна быть равной или больше 5.3
+Его необходимо собрать со следующими ключами:
+ ‘—enable-pcntl’ ‘—enable-shmop’ ‘—enable-sockets’
+
+Рекомендуемая нами конфигурация php (файл go.sh):
+
+--------начало скрипта---------
+@
+#!/bin/sh
+DEST_PATH=/usr
+./configure \
+--enable-fastcgi \
+--with-mysql=/usr/local --enable-ftp --enable-dbase \
+--with-iconv \
+--with-gd=$DEST_PATH --enable-gd-native-ttf=$DEST_PATH \
+--with-jpeg-dir=$DEST_PATH --with-png-dir=$DEST_PATH \
+--with-freetype-dir=$DEST_PATH --with-ttf \
+--with-zlib-dir=$DEST_PATH \
+--enable-force-cgi-redirect --enable-inline-optimization \
+--disable-debug --enable-libgcc \
+--with-regex=php \
+--with-libxml-dir=$DEST_PATH \
+--enable-bcmath \
+--with-kerberos \
+--with-bz2=$DEST_PATH \
+--enable-calendar \
+--enable-exif \
+--enable-ftp \
+--with-xpm-dir=$DEST_PATH \
+--enable-gd-native-ttf \
+--with-gettext=$DEST_PATH \
+--enable-intl \
+--enable-mbstring \
+--with-mcrypt=$DEST_PATH \
+--with-mysql \
+--with-curl \
+--enable-pcntl \
+--with-pdo-mysql \
+--enable-sockets \
+--with-xsl \
+--with-pear \
+--with-imap-ssl \
+--with-pcre-regex \
+--enable-shmop 
+@
+-------------конец скрипта-----------
+
+Даный скрипт копируем в директорию исходников php, рядом с configure, устанавливаем права: 
+chmod +x go.sh и запускаем.
+После - make && make install
+
+Если всё прошло нормально, то версию CLI интерпретатора php необходимо слинковать с /usr/bin/php
+
+Если даём команду:
+
+/usr/bin/php --version
+
+то должны получить примерно такое:
+
+PHP 5.3.2 (cli) (built: Mar 11 2010 20:17:27)
+Copyright (c) 1997-2010 The PHP Group
+Zend Engine v2.3.0, Copyright (c) 1998-2010 Zend Technologies
+
+*Установка библиотеки libevent*
+
+Самый простой способ установить её через pecl, дав команду
+pecl install libevent. Но там может находиться версия, которая меньше или равна 0.0.2
+
+В этом случае библиотеку следует установить из исходников:
+
+Взять можно отсюда (stable):
+http://www.monkey.org/~provos/libevent/
+
+После сборки и установки библиотеки, необходимо в php.ini прописать следующую строчку, если её нет в наличии:
+
+extension=libevent.so
+
+__Рекомендуется установить proctitle__
+
+Даём команду:
+pecl install proctitle
+
+Установка самого phpDaemon
+@
+cd /usr/local
+git clone http://github.com/kakserpom/phpdaemon.git
+
+chmod +x phpdaemon/bin/phpdaemon
+ln -s /usr/local/phpdaemon/bin/phpdaemon /usr/bin/phpd
+@
+Для DEBIAN-like!
+@
+ln -s /usr/bin/phpd /etc/init.d/phpd
+update-rc.d defaults phpd
+@
+Стартует демон командой:
+
+phpd start
+
+Демон запущен и готов к работе.
