@@ -9,5 +9,3 @@ GearmanApp
 WebSocketPipe
 подумать над ограничением коннектов в mysql/postgres/memcache
 прямое чтение без буфера (возможность)
-методы lockRead/unlockRead приостановки чтения
-ограничения на размер пакета (в т.ч. для WebSocket), против DoS.
