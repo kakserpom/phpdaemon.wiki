@@ -4,11 +4,11 @@ h2. How to execute a code with the given time delay?
 
 If you want to create an event that runs periodically, you should to create a custom Request object add push it to the queue (pushRequest). We recommend you to save an object in property of the context (AppInstance/session...) for later manipulations (this property is myInterval in the following example).
 This is an example. At context of the init() method of your application:
-{{{
+```
     $this->myInterval = $this->pushRequest(new Example_Interval($this,$this));
-}}}
+```
 Class Example_Interval defines behavior of the interval.
-{{{
+```
 class Example_Interval extends Request
 {
  public function run()
@@ -17,4 +17,4 @@ class Example_Interval extends Request
   $this->sleep(10); // asleep for a 10 seconds.
  }
 }
-}}}
+```
