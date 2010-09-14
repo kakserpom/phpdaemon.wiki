@@ -7,6 +7,5 @@ Coming soon (one or several days):
 Coming later:
 - Max. conn. in mysql/postgres/memcache
 - CGI max. proc.
-- Assigning clients to workers (?)
 - CGI keep-alive
 - Client for Voldemort (?)
