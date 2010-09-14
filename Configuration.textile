@@ -1,4 +1,4 @@
-= Configure default application =
+h3. Configure default application
 
 After you are done with [[installation|Install]] and sample web-page is available, you may proceed.
 
@@ -12,7 +12,8 @@ In first place, you have to make yourapplication.php a default application. You 
  * or make webserver pass APPNAME parameter set to yourapplication:
   *for nginx set fastcgi_param APPNAME "yourapplication"; option (see also http://wiki.nginx.org/NginxHttpFcgiModule)
 
-= Options =
+h3. Options
+
 You can set these options using phpdaemon.conf.php and override it using command-line like this: --max-workers=1 .
 
 || *option* || *type* || *default value* || *description* ||
