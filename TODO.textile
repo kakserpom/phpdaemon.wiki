@@ -5,3 +5,4 @@
 - AsyncHttpStream (isn't curl_multi enough?)
 - GearmanApp (communication with gearmand?)
 - Max. conn. in mysql/postgres/memcache
+- Add optional 'callback' parameter to WebSocket's sendFrame.
