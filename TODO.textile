@@ -1,7 +1,7 @@
 *Sorted by descending priority:*
 
 Coming soon (one or several days):
-- Runkit_Sandbox (!!!)
+- Redis client.
 - Max. conn. in mysql/postgres/memcache
 - SharedObject for WebSocket. 
 
