@@ -6,3 +6,4 @@
 - GearmanApp (communication with gearmand?)
 - Max. conn. in mysql/postgres/memcache
 - Add optional 'callback' parameter to WebSocket's sendFrame.
+- HTTP-server should pass websocket-connections to WebSocketServer
