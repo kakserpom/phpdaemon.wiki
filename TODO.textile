@@ -1,11 +1,11 @@
 *Sorted by descending priority:*
 
 Coming soon (one or several days):
+- Max. conn. in mysql/postgres/memcache
 - SharedObject for WebSocket. 
 - Opera "Server Events" support for WebSocketConnection. (?)
 
-Coming later:
-- Max. conn. in mysql/postgres/memcache
+Coming 
 - CGI max. proc.
 - CGI keep-alive
 - Client for Voldemort (?)
