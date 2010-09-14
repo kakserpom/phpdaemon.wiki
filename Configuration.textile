@@ -1,6 +1,6 @@
 = Configure default application =
 
-After you are done with [Install installation] and sample web-page is available, you may proceed.
+After you are done with [[Install installation]] and sample web-page is available, you may proceed.
 
 Look at appResolver.php, it contains a standard Application Resolver which is responsible for initializing Application Instances.
 
