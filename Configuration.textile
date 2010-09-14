@@ -44,6 +44,7 @@ You can set these options using phpdaemon.conf.php and override it using command
 || auto-gc || number || 1 || Enable garbage collector after each auto-gc number of requests. 0 disables garbage collector.||
 || mpm-delay || time || 1s || Time period for calling Multi-Process Manager. MPM is responsible for spawning/shutting down workers according to min-spare-workers/max-spare-workers options.||
 || log-signals || boolean || 0 || DEBUG: Enable logging of SYSCTL signals.||
+|| log-errors || boolean || 1 || Enable logging of local errors such as Undefined route in WebSocketServer, etc. ||
 || log-fastcgi-records || boolean || 0 || DEBUG: Enable logging of FastCGI requests.||
 || chunk-size || size || 8k || Maximum size of response chunk passed to webserver. Pay attention to it if webserver has a small buffer size.||
 || max-concurrent-requests-per-worker || number || 1000 || Number of concurent requests that can be handled by a single worker. WARNING: If set to more than 1, it may increase number of responses server, but failed worker (on syntax error or similar) may lead to more than 1 failed request at once.||
