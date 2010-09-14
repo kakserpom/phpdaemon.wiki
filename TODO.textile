@@ -1,8 +1,6 @@
 *Sorted by descending priority:*
 
 Coming soon (one or several days):
-- HTTP-server should pass websocket-connections to WebSocketServer
-- Add optional 'callback' parameter to WebSocket's sendFrame.
 - Advanced adaptive WebSocket connector that switches between native WebSocket, Flash connector and two types of COMET.
 
 Coming later:
