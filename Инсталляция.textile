@@ -2,9 +2,9 @@
 
 Для работы phpDaemon нам потребуются:
 
-- Непосредственно сам phpDaemon
-- libevent (Библиотека передачи событий)
-- php >=5.3 (Интерпретатор php)
+* Непосредственно сам phpDaemon
+* libevent (Библиотека передачи событий)
+* php >=5.3 (Интерпретатор php)
 
 *Установка и конфигурация php*
 
@@ -14,9 +14,9 @@
 
 Рекомендуемая нами конфигурация php (файл go.sh):
 
---------начало скрипта---------
-@
-#!/bin/sh
+
+
+bc. #!/bin/sh
 DEST_PATH=/usr
 ./configure \
 --enable-fastcgi \
@@ -52,18 +52,19 @@ DEST_PATH=/usr
 --with-imap-ssl \
 --with-pcre-regex \
 --enable-shmop 
-@
--------------конец скрипта-----------
+
+
 
 Даный скрипт копируем в директорию исходников php, рядом с configure, устанавливаем права: 
-chmod +x go.sh и запускаем.
-После - make && make install
+
+<span style="color: green">chmod +x go.sh</span>и запускаем.
+После - <span style="color: green">make && make install</span>
 
 Если всё прошло нормально, то версию CLI интерпретатора php необходимо слинковать с /usr/bin/php
 
 Если даём команду:
 
-/usr/bin/php --version
+<span style="color: green">/usr/bin/php --version</span>
 
 то должны получить примерно такое:
 
@@ -79,32 +80,32 @@ pecl install libevent. Но там может находиться версия,
 В этом случае библиотеку следует установить из исходников:
 
 Взять можно отсюда (stable):
-http://www.monkey.org/~provos/libevent/
+"http://www.monkey.org/~provos/libevent/":http://www.monkey.org/~provos/libevent/
 
-После сборки и установки библиотеки, необходимо в php.ini прописать следующую строчку, если её нет в наличии:
+После сборки и установки библиотеки, необходимо в __php.ini__ прописать следующую строчку, если её нет в наличии:
 
-extension=libevent.so
+<span style="color: green">extension=libevent.so</span>
 
-__Рекомендуется установить proctitle__
+__*Рекомендуется установить proctitle*__
 
 Даём команду:
-pecl install proctitle
+<span style="color: green">pecl install proctitle</span>
 
 Установка самого phpDaemon
-@
+<span style="color: green">
 cd /usr/local
 git clone http://github.com/kakserpom/phpdaemon.git
 
 chmod +x phpdaemon/bin/phpdaemon
 ln -s /usr/local/phpdaemon/bin/phpdaemon /usr/bin/phpd
-@
+</span>
 Для DEBIAN-like!
-@
+<span style="color: green">
 ln -s /usr/bin/phpd /etc/init.d/phpd
 update-rc.d defaults phpd
-@
+</span>
 Стартует демон командой:
-
+<span style="color: green">
 phpd start
-
+</span>
 Демон запущен и готов к работе.
