@@ -1,0 +1,24 @@
+#summary FAQ
+
+===Как сделать событие, которое вызывается через заданный временной интервал?===
+Чтобы задать событие, необходимо задать создать объект запроса, и вставить его в очередь (pushRequest). Для дальнейших манипуляций с объектом рекомендуется сохранить его в свойстве (в данном случае myInterval).
+Этот пример - в контексте метода init() в классе Вашего приложения:
+{{{
+    $r = new stdClass;
+    $r->attrs = new stdClass;
+    $r->attrs->stdin_done = TRUE;
+    $r->attrs->params_done = TRUE;
+    $r->attrs->chunked = FALSE;
+    $this->myInterval = $this->pushRequest(new Example_Interval($this,$this,$r));
+}}}
+Класс Example_Interval в данном случае определяет логику этого интервала:
+{{{
+class Example_Interval extends Request
+{
+ public function run()
+ {
+  Daemon::log(__CLASS__.' invoked at '.date('r')); // выводим тестовое отладочное сообщение в качестве демонстрации
+  $this->sleep(10); // засыпаем на 10 секунд.
+ }
+}
+}}}
