@@ -4,26 +4,25 @@ h3. Step 1. Download.
 
 Unpack the archive to destination folder or grub svn: 
 
-bc. $ tar xzf phpdaemon*.tar.gz
+bc. tar xzf phpdaemon*.tar.gz
 
 or 
 
-bc. $ svn checkout http://phpdaemon.googlecode.com/svn/trunk/ $path
+bc. svn checkout http://phpdaemon.googlecode.com/svn/trunk/ $path
 
 Note that $path must be replaced with path you like to install phpDaemon. 
 
 h3. Step 2. Install.
 
-bc. $ chmod +x $path/bin/phpdaemon
+bc. chmod +x $path/bin/phpdaemon
 
 Make sure that /usr/bin/php linked to PHP 5 CLI. 
 
 Make sure that PHP >= 5.3 compiled with '--enable-pcntl' '--enable-shmop' '--enable-sockets'. 
 
-bc. $ pecl install libevent
-
-$ ln -s $path/bin/phpdaemon /usr/bin/phpd
-$ phpd start
+bc. pecl install libevent
+ln -s $path/bin/phpdaemon /usr/bin/phpd
+phpd start
 
 WARNING: if the current version of pecl-libevent is 0.0.2, you should install it from source:
 
