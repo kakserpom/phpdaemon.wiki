@@ -8,6 +8,5 @@ Coming later:
 - CGI max. proc.
 - Assigning clients to workers (?)
 - CGI keep-alive
-- Improvement time-parser in config.
 - AsyncHttpStream (isn't curl_multi enough?)
 - GearmanNode (communication with gearmand?)
