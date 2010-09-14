@@ -15,6 +15,7 @@ h3. Reopen log files
  * Command-line: phpd reopenlog 
 
 h3. Graceful restart
+
 Restarts each worker when they go idle. 
  * SYSCTL: SIGUSR2 
  * Command-line: phpd reload
