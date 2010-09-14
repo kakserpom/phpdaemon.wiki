@@ -8,5 +8,5 @@ Coming later:
 - CGI max. proc.
 - Assigning clients to workers (?)
 - CGI keep-alive
-- AsyncHttpStream (isn't curl_multi enough?)
 - GearmanNode (communication with gearmand?)
+- Client for Voldermort (?)
