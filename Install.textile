@@ -6,7 +6,7 @@ bc. tar xzf phpdaemon*.tar.gz
 
 or 
 
-bc. svn checkout http://phpdaemon.googlecode.com/svn/trunk/ $path
+bc. git clone git://github.com/kakserpom/phpdaemon.git $path
 
 Note that $path must be replaced with path you like to install phpDaemon. 
 
