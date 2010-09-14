@@ -55,7 +55,7 @@ DEST_PATH=/usr
 
 
 
-Даный скрипт копируем в директорию исходников php, рядом с configure, устанавливаем права: 
+Данный скрипт копируем в директорию исходников php, рядом с configure, устанавливаем права: 
 
 <span style="color: green">chmod +x go.sh</span> и запускаем.
 После - <span style="color: green">make && make install</span>
