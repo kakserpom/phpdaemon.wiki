@@ -17,8 +17,8 @@ h3. Options
 You can set these options using phpdaemon.conf.php and override it using command-line like this: --max-workers=1 .
 
 || *option* || *type* || *default value* || *description* ||
-|| listen || string || 127.0.0.1,unix:/tmp/phpdaemon.sock || Values are delimited with comma. Allowed formats: 1.2.3.4[:65535] or unix:/path/to/file ||
-|| listen-port || integer || 9000 || Default port ||
+|| mod-fastcgi-listen || string || 127.0.0.1,unix:/tmp/phpdaemon.fcgi.sock || Values are delimited with comma. Allowed formats: 1.2.3.4[:65535] or unix:/path/to/file ||
+|| mod-fastcgi-listen-port || integer || 9000 || Default port ||
 || allowed-clients || string || 127.0.0.1 || IP allowed to make requests. CIDR-masks are supported ||
 || max-requests || number || 1k	|| Maximum number of requests the worker will serve before restart. 0 - infinite.||
 || max-memory-usage || size || 0b || Permitted maximum amount of allocated memory. Worker will restart if application consumed more memory by the end of request. ||
