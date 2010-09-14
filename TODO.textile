@@ -1,7 +1,6 @@
 *Sorted by descending priority:*
 
 Coming soon (one or several days):
-- Fix bugs in FileReader.
 - SharedObject for WebSocket. 
 - Opera "Server Events" support for WebSocketConnection. (?)
 
