@@ -26,6 +26,7 @@ phpd start
 Now it should be running if no troubles hapenned. 
 
 We recommend to install 'proctitle' from PECL (this extension allows to set human-readable titles of processes). 
+We also recommend to install 'runkit' from PECL (you MUST use http://github.com/zenovich/runkit, pecl's version is very old)
 
 bc. pecl install proctitle
 
