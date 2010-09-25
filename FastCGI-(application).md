@@ -1,3 +1,3 @@
-h2. Description
+h3. Description
 
 This is the FastCGI server for phpDaemon.
