@@ -4,7 +4,7 @@ This is the FastCGI server for phpDaemon.
 
 h3. Configuration
 
-_Note_ always use prefix "mod-fastcgi-" before option name. Example: mod-fastcgi-listen.
+*Note:* always use prefix "mod-fastcgi-" before option name. Example: _mod-fastcgi-listen_.
 
 || *Option* || *Type* || *Default value* || *Description* ||
 || listen || string || 127.0.0.1,unix:/tmp/phpdaemon.fcgi.sock || Values are delimited with comma. Allowed formats: 1.2.3.4[:65535] or unix:/path/to/file ||
