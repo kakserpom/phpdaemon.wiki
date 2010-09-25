@@ -2,7 +2,17 @@ h3. Description
 
 This is the FastCGI server for phpDaemon.
 
-h3. Configuration
+h3. Options
+
+* @enable@
+ Enables application
+* @listen@
+ What to listen by server. Values are delimited by comma.
+ Allowed formats: 1.2.3.4[:65535] or unix://path/to/file
+* @listen-port@
+ What port to listen.
+* @allowed-clients@
+ IP addresses (separated by comma) allowed to make requests. CIDR-masks are supported
 
 *Note:* always use prefix "mod-fastcgi-" before option name. Example: _mod-fastcgi-listen_.
 
