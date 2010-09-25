@@ -24,8 +24,6 @@ You can set these options using phpdaemon.conf.php and override it using command
 || cwd || string || . || Change current working directory for application. ||
 || path	|| string || || Path to Application Resolver.||
 || ob-filter-auto || boolean || 1 || Enable default ob_ filter. ||
-|| log-storage || string || /var/log/phpdaemon-%DATE=d.m.Y%.log || Path to log file. Metatag DATE is supported. ||
-|| logging || number || 1 || Log level. ||
 || user || string || null || Username for workers. Set it to secure username, DO NOT USE root.||
 || group || string || null || Groupname for workers. Set it to secure groupname, DO NOT USE root.||
 || keep-alive || time || 0s || Idle timeout before closing keep-alive connection. WARNING: When setting value other than 0, be aware that nginx and some other web-servers DO NOT SUPPORT keep-alive connections with FastCGI backends. ||
@@ -51,7 +49,8 @@ h3. Worker graceful restarting
 || max-idle || time || 0s || Worker will restart when idle for more than max-idle ||
 
 h3. Logging-related:
-
+|| log-storage || string || /var/log/phpdaemon-%DATE=d.m.Y%.log || Path to log file. Metatag DATE is supported. ||
+|| logging || number || 1 || Log level. ||
 || log-signals || boolean || 0 || DEBUG: Enable logging of SYSCTL signals.||
 || log-errors || boolean || 1 || Enable logging of local errors such as Undefined route in WebSocketServer, etc. ||
 || log-fastcgi-records || boolean || 0 || DEBUG: Enable logging of FastCGI requests.||
