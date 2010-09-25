@@ -45,6 +45,7 @@ h3. MPM-related:
 || max-spare-workers || number || 20 || Maximum number of spare workers: phpDaemon will shutdown extra workers when amount of requests reduces, but will keep number of spare workers equal to the specified level.||
 
 h3. Worker limiting:
+
 || max-requests || number || 1k	|| Maximum number of requests the worker will serve before restart. 0 - infinite.||
 || max-memory-usage || size || 0b || Permitted maximum amount of allocated memory. Worker will restart if application consumed more memory by the end of request. ||
 || max-idle || time || 0s || Worker will restart when idle for more than max-idle ||
