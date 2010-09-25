@@ -37,7 +37,7 @@ You can set these options using phpdaemon.conf.php and override it using command
 || max-concurrent-requests-per-worker || number || 1000 || Number of concurent requests that can be handled by a single worker. WARNING: If set to more than 1, it may increase number of responses server, but failed worker (on syntax error or similar) may lead to more than 1 failed request at once.||
 
 h3. MPM-related:
-| start-workers || number || 20 || Number of workers to be created on startup.||
+|| start-workers || number || 20 || Number of workers to be created on startup.||
 || min-workers || number || 20 || Minimum number of workers.||
 || max-workers || number || 80 || Maximum number of workers.||
 || min-spare-workers || number || 20 || Minimum number of spare workers: phpDaemon will spawn extra workers when amount of web-server requests increases, to keep enough spare workers at the specifed level. Top-limited by max-workers.||
