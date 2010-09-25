@@ -17,12 +17,6 @@ h3. Options
 You can set these options using phpdaemon.conf.php and override it using command-line like this: --max-workers=1 .
 
 || *Option* || *Type* || *Default value* || *Description* ||
-|| chroot || string || / || Change root for application. ||
-|| cwd || string || . || Change current working directory for application. ||
-|| user || string || null || Username for workers. Set it to secure username, DO NOT USE root.||
-|| group || string || null || Groupname for workers. Set it to secure groupname, DO NOT USE root.||
-|| auto-gc || number || 1 || Enable garbage collector after each auto-gc number of requests. 0 disables garbage collector.||
-
 
 h3. Worker graceful restarting
 
@@ -55,6 +49,14 @@ h3. Requests
 || expose || boolean || 1 || Enable X-Powered-By header with FastCGI version ||
 || keep-alive || time || 0s || Idle timeout before closing keep-alive connection. WARNING: When setting value other than 0, be aware that nginx and some other web-servers DO NOT SUPPORT keep-alive connections with FastCGI backends. ||
 || auto-read-body-file || boolean || 1 || Automatically detects FastCGI parameter REQUEST_BODY_FILE, request body will be read from file created by web-server. ||
+
+h3. Worker-related
+
+|| chroot || string || / || Change root for application. ||
+|| cwd || string || . || Change current working directory for application. ||
+|| user || string || null || Username for workers. Set it to secure username, DO NOT USE root.||
+|| group || string || null || Groupname for workers. Set it to secure groupname, DO NOT USE root.||
+|| auto-gc || number || 1 || Enable garbage collector after each auto-gc number of requests. 0 disables garbage collector.||
 
 h3. Logging-related:
 
