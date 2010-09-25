@@ -49,6 +49,7 @@ h3. Worker graceful restarting
 || max-idle || time || 0s || Worker will restart when idle for more than max-idle ||
 
 h3. Logging-related:
+
 || log-storage || string || /var/log/phpdaemon-%DATE=d.m.Y%.log || Path to log file. Metatag DATE is supported. ||
 || logging || number || 1 || Log level. ||
 || log-signals || boolean || 0 || DEBUG: Enable logging of SYSCTL signals.||
