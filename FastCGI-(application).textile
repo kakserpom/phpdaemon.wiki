@@ -7,6 +7,7 @@ h3. Configuration
 *Note:* always use prefix "mod-fastcgi-" before option name. Example: _mod-fastcgi-listen_.
 
 || *Option* || *Type* || *Default value* || *Description* ||
+|| enable || boolean || 0 || Enables this application. ||
 || listen || string || 127.0.0.1,unix:/tmp/phpdaemon.fcgi.sock || Values are delimited with comma. Allowed formats: 1.2.3.4[:65535] or unix:/path/to/file ||
 || listen-port || integer || 9000 || Default port ||
 || allowed-clients || string || 127.0.0.1 || IP allowed to make requests. CIDR-masks are supported ||
