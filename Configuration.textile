@@ -17,7 +17,7 @@ h3. Options
 You can set these options using phpdaemon.conf.php and override it using command-line like this: --max-workers=1 .
 
 || *Option* || *Type* || *Default value* || *Description* ||
-|| expose.|| boolean || 1 || Enable X-Powered-By header with FastCGI version ||
+|| expose || boolean || 1 || Enable X-Powered-By header with FastCGI version ||
 || pid-file || string || /var/run/phpdaemon.pid || Path to pid-file. Make sure write access is available. ||
 || config-file || string || dir_of_phpdaemon/conf/phpdaemon.conf.php || Path to configuration file. ||
 || chroot || string || / || Change root for application. ||
