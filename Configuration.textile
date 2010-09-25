@@ -31,6 +31,7 @@ h3. Worker graceful restarting
 || max-idle || time || 0s || Worker will restart when idle for more than max-idle ||
 
 h3. Main pathes
+
 || pid-file || string || /var/run/phpdaemon.pid || Path to pid-file. Make sure write access is available. ||
 || config-file || string || dir_of_phpdaemon/conf/phpdaemon.conf.php || Path to configuration file. ||
 || path	|| string || || Path to Application Resolver.||
