@@ -1,0 +1,16 @@
+h3. Description
+
+This is the FastCGI server for phpDaemon.
+
+h3. Configuration
+*Note:*  always use prefix "mod-fastcgi-" before option name. Example: mod-fastcgi-listen.
+
+|| *Option* || *Type* || *Default value* || *Description* ||
+|| listen || string || 127.0.0.1,unix:/tmp/phpdaemon.fcgi.sock || Values are delimited with comma. Allowed formats: 1.2.3.4[:65535] or unix:/path/to/file ||
+|| listen-port || integer || 9000 || Default port ||
+|| allowed-clients || string || 127.0.0.1 || IP allowed to make requests. CIDR-masks are supported ||
+
+|| sendfile || boolean || 0 || When turned on, response body is written into temporary file. The name of temporary file is passed to webserver with X-Sendfile header. This behaviour is supported by lighttpd. FastCGI parameter DONT_USE_SENDFILE deactives the option even if set to 1.||
+|| sendfile-dir || string || /dev/shm || Path to store temporary files.||
+|| sendfile-prefix || string || fcgi- || Temporary files prefix.||
+|| sendfile-only-by-command || boolean || 0 || If sendfile is 1, enable sendfile behaviour only by FastCGI parameter USE_SENDFILE.||
