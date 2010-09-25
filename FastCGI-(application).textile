@@ -4,14 +4,14 @@ This is the FastCGI server for phpDaemon.
 
 h3. Options
 
-* @enable@
+* *enable*
  Enables application
-* @listen@
+* *listen*
  What to listen by server. Values are delimited by comma.
- Allowed formats: 1.2.3.4[:65535] or unix://path/to/file
-* @listen-port@
+ Allowed formats: _1.2.3.4[:65535]_ or _unix://path/to/file_
+* *listen-port*
  What port to listen.
-* @allowed-clients@
+* *allowed-clients*
  IP addresses (separated by comma) allowed to make requests. CIDR-masks are supported
 
 *Note:* always use prefix "mod-fastcgi-" before option name. Example: _mod-fastcgi-listen_.
