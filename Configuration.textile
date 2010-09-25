@@ -69,6 +69,3 @@ h3. Logging-related:
 || log-errors || boolean || 1 || Enable logging of local errors such as Undefined route in WebSocketServer, etc. ||
 || log-fastcgi-records || boolean || 0 || DEBUG: Enable logging of FastCGI requests.||
 
-h3. Move to other pages:
-
-|| *Option* || *Type* || *Default value* || *Description* ||
