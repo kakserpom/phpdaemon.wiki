@@ -42,7 +42,6 @@ h3. MPM-related:
 || max-workers || number || 80 || Maximum number of workers.||
 || min-spare-workers || number || 20 || Minimum number of spare workers: phpDaemon will spawn extra workers when amount of web-server requests increases, to keep enough spare workers at the specifed level. Top-limited by max-workers.||
 || max-spare-workers || number || 20 || Maximum number of spare workers: phpDaemon will shutdown extra workers when amount of requests reduces, but will keep number of spare workers equal to the specified level.||
-|
 
 h3. Worker limiting:
 || max-requests || number || 1k	|| Maximum number of requests the worker will serve before restart. 0 - infinite.||
