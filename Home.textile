@@ -1,2 +1,2 @@
-[[n English|Documentation]]
+[[In English|Documentation]]
 [[По-русски|Документация]]
