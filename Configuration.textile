@@ -37,6 +37,7 @@ You can set these options using phpdaemon.conf.php and override it using command
 || max-concurrent-requests-per-worker || number || 1000 || Number of concurent requests that can be handled by a single worker. WARNING: If set to more than 1, it may increase number of responses server, but failed worker (on syntax error or similar) may lead to more than 1 failed request at once.||
 
 h3. MPM-related:
+
 || start-workers || number || 20 || Number of workers to be created on startup.||
 || min-workers || number || 20 || Minimum number of workers.||
 || max-workers || number || 80 || Maximum number of workers.||
@@ -49,11 +50,13 @@ h3. Worker limiting:
 || max-idle || time || 0s || Worker will restart when idle for more than max-idle ||
 
 h3. Logging-related:
+
 || log-signals || boolean || 0 || DEBUG: Enable logging of SYSCTL signals.||
 || log-errors || boolean || 1 || Enable logging of local errors such as Undefined route in WebSocketServer, etc. ||
 || log-fastcgi-records || boolean || 0 || DEBUG: Enable logging of FastCGI requests.||
 
-h3. Move to other pages (temp. section):
+h3. Move to other pages:
+
 || mod-fastcgi-listen || string || 127.0.0.1,unix:/tmp/phpdaemon.fcgi.sock || Values are delimited with comma. Allowed formats: 1.2.3.4[:65535] or unix:/path/to/file ||
 || mod-fastcgi-listen-port || integer || 9000 || Default port ||
 || allowed-clients || string || 127.0.0.1 || IP allowed to make requests. CIDR-masks are supported ||
