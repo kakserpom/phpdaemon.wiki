@@ -8,4 +8,4 @@ WIKI contributions.
 Clientside connector "websocket" was done by Dmitry. He also reported several important bugs.
 
 * *kak.serpom.po.yaitsam@gmail.com* - active maintainer
-The rest.
+All the rest.
