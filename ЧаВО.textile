@@ -9,7 +9,8 @@ bc. $this->myInterval = $this->pushRequest(new Example_Interval($this,$this));
 
 Класс Example_Interval в данном случае определяет логику этого интервала:
 
-```php class Example_Interval extends Request
+```php
+class Example_Interval extends Request
 {
  public function run()
  {
