@@ -5,7 +5,9 @@ h3. Как сделать событие, которое вызывается ч
 Чтобы задать событие, необходимо задать создать объект запроса, и вставить его в очередь (pushRequest). Для дальнейших манипуляций с объектом рекомендуется сохранить его в свойстве (в данном случае myInterval).
 Этот пример - в контексте метода init() в классе Вашего приложения:
 
-bc. $this->myInterval = $this->pushRequest(new Example_Interval($this,$this));
+```php5
+$this->myInterval = $this->pushRequest(new Example_Interval($this,$this));
+```
 
 Класс Example_Interval в данном случае определяет логику этого интервала:
 
