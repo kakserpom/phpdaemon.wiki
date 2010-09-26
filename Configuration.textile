@@ -1,4 +1,4 @@
-h3. Configure default application
+[[Page Name]]h3. Configure default application
 
 After you are done with [[installation]] and sample web-page is available, you may proceed.
 
@@ -28,7 +28,7 @@ h3. Worker graceful restarting
 * *max-idle*
  Worker will restart when idle for more than max-idle value.
 
-h3. Main pathes
+h3. Main paths
 
 * *pid-file*
  Path to pid-file. Make sure write access is available.
@@ -47,14 +47,33 @@ h3. Main pathes
 
 h3. Master-related:
 
-|| *Option* || *Type* || *Default value* || *Description* ||
-|| mpm-delay || time || 1s || Time period for calling Multi-Process Manager. MPM is responsible for spawning/shutting down workers according to min-spare-workers/max-spare-workers options.||
-|| start-workers || number || 20 || Number of workers to be created on startup.||
-|| min-workers || number || 20 || Minimum number of workers.||
-|| max-workers || number || 80 || Maximum number of workers.||
-|| min-spare-workers || number || 20 || Minimum number of spare workers: phpDaemon will spawn extra workers when amount of web-server requests increases, to keep enough spare workers at the specifed level. Top-limited by max-workers.||
-|| max-spare-workers || number || 20 || Maximum number of spare workers: phpDaemon will shutdown extra workers when amount of requests reduces, but will keep number of spare workers equal to the specified level.||
-|| master-priorty || number || 100 || Priority of master process. ||
+* *mpm-delay*
+ Time period for calling Multi-Process Manager. MPM is responsible for spawning/shutting down workers according to min-spare-workers/max-spare-workers options.
+ Default value is _1s_
+
+* *start-workers*
+ Number of workers to be created on startup.
+ Default is _20_
+
+* *min-workers*
+ Minimum number of workers.
+ Default is _20_
+
+* *max-workers*
+ Maximum number of workers.
+ Default is _80_
+
+* *min-spare-workers*
+ Minimum number of spare workers: phpDaemon will spawn extra workers when amount of web-server requests increases, to keep enough spare workers at the specifed level. Top-limited by max-workers.
+ Default is _20_
+
+* *max-spare-workers*
+ Maximum number of spare workers: phpDaemon will shutdown extra workers when amount of requests reduces, but will keep number of spare workers equal to the specified level.
+ Default is _20_
+
+* *master-priorty*
+ Priority of master process.
+ Default is _100_
 
 h3. Requests
 
