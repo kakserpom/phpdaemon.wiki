@@ -34,7 +34,7 @@ Example of configuration:
 ```nginx
 location /Example/
 {
-    fastcgi_pass 127.0.0.1:9000;
+    fastcgi_pass unix:/tmp/phpdaemon.fcgi.sock;
     fastcgi_param APPNAME Example;
     include fastcgi_params;
 }
