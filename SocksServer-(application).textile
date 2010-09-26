@@ -1,0 +1,27 @@
+h3. Description
+
+This transport application provides Socks server for phpDaemon.
+
+h3. Options
+
+*Note:* always use prefix _mod-socksserver-_ before option name. Example: _mod-socksserver-listen_.
+
+* *enable* (_0_)
+ Enables application.
+* *listen* (_tcp://0.0.0.0_)
+ What to listen by server. Values are delimited by comma.
+ Allowed formats: _1.2.3.4[:65535]_ or _unix://path/to/file_
+* *listen-port* (_1080_)
+ What port to listen.
+* *auth* (_0_)
+ When turned on, client should send username and password.
+* *username* (_Username_)
+Username for authentication.
+* *password* (_Password_)
+Password for authentication.
+* *allowed-clients* (empty string)
+ IP addresses (separated by comma) allowed to make requests. CIDR-masks are supported. Leave empty to disable filtering.
+
+h3. Usage
+
+...
