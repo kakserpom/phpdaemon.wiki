@@ -44,10 +44,10 @@ h3. Запросы
 || *Опция* || *Тип* || *По-умолчанию* || *Описание* ||
 || chunk-size || размер || 8k || Максимальный размер куска HTTP-ответа. Соблюдайте осторожность если вышестоящий веб-сервер имеет маленький размер буфера.||
 || max-concurrent-requests-per-worker || число || 1000 || Максимальное кол-во одновременно выполняемых запросов в одном рабочем процессе. ВНИМАНИЕ: если установлено больше одного, то это может повысить производительность, однако ошибки выполнения (напр. синтаксические). Могут повлиять на несколько запросов сразу.||
-|| ob-filter-auto || boolean || 1 || Enable default ob_ filter. ||
-|| expose || boolean || 1 || Enable X-Powered-By header with FastCGI version ||
-|| keep-alive || time || 0s || Idle timeout before closing keep-alive connection. WARNING: When setting value other than 0, be aware that nginx and some other web-servers DO NOT SUPPORT keep-alive connections with FastCGI backends. ||
-|| auto-read-body-file || boolean || 1 || Automatically detects FastCGI parameter REQUEST_BODY_FILE, request body will be read from file created by web-server. ||
+|| ob-filter-auto || boolean || 1 || Включить дефолтный ob_ фильтр. ||
+|| expose || boolean || 1 || Включить заголовок X-Powered-By содержащий версию phpDaemon. ||
+|| keep-alive || time || 0s || Таймаут перед закрытием keep-alive соединения. WARNING: При задании значения отличного от 0, обратите внимание что nginx и некоторые другие НЕ ПОДДЕРЖИВАЮТ keep-alive соединения с FastCGI бекэндами. ||
+|| auto-read-body-file || boolean || 1 || Автоматически реагирует на FastCGI параметр REQUEST_BODY_FILE и читает тело запроса из файла, созданного веб-сервером. ||
 
 h3. Worker-related
 
