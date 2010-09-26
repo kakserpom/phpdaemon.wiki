@@ -1,4 +1,4 @@
-[[Page Name]]h3. Configure default application
+h3. Configure default application
 
 After you are done with [[installation]] and sample web-page is available, you may proceed.
 
