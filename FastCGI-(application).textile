@@ -4,6 +4,8 @@ This transport application provides FastCGI server for phpDaemon.
 
 h3. Options
 
+*Note:* always use prefix _mod-fastcgi-_ before option name. Example: _mod-fastcgi-listen_.
+
 * *enable* (_0_)
  Enables application
 * *listen* (_tcp://127.0.0.1,unix:/tmp/phpdaemon.fcgi.sock_)
