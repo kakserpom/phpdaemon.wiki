@@ -49,12 +49,12 @@ h3. Запросы
 || keep-alive || time || 0s || Таймаут перед закрытием keep-alive соединения. WARNING: При задании значения отличного от 0, обратите внимание что nginx и некоторые другие НЕ ПОДДЕРЖИВАЮТ keep-alive соединения с FastCGI бекэндами. ||
 || auto-read-body-file || boolean || 1 || Автоматически реагирует на FastCGI параметр REQUEST_BODY_FILE и читает тело запроса из файла, созданного веб-сервером. ||
 
-h3. Worker-related
+h3. Рабочие процессы
 
-|| chroot || string || / || Change root for application. ||
-|| cwd || string || . || Change current working directory for application. ||
-|| user || string || null || Username for workers. Set it to secure username, DO NOT USE root.||
-|| group || string || null || Groupname for workers. Set it to secure groupname, DO NOT USE root.||
+|| chroot || string || / || Смена системного корня для рабочих процессов. ||
+|| cwd || string || . || Задание рабочей директории для рабочих процессов. ||
+|| user || string || null || Пользователь для рабочих процессов. Используйте безопасного пользователя, не используйте root, если не знаете что делаете.||
+|| group || string || null || Группа для рабочих процессов. Используйте безопасную группу, не используйте root, если не знаете что делаете.||
 || auto-gc || number || 1 || Enable garbage collector after each auto-gc number of requests. 0 disables garbage collector.||
 
 h3. Logging-related:
