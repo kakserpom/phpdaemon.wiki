@@ -30,11 +30,20 @@ h3. Worker graceful restarting
 
 h3. Main pathes
 
-|| *Option* || *Type* || *Default value* || *Description* ||
-|| pid-file || string || /var/run/phpdaemon.pid || Path to pid-file. Make sure write access is available. ||
-|| config-file || string || dir_of_phpdaemon/conf/phpdaemon.conf.php || Path to configuration file. ||
-|| path	|| string || || Path to Application Resolver.||
-|| ipc-wstate || string	|| /var/run/phpdaemon-wstate.ipc || Path to IPC file. Write access required. ||
+* *pid-file*
+ Path to pid-file. Make sure write access is available.
+ Default path is _/var/run/phpdaemon.pid_
+
+* *config-file*
+ Path to configuration file.
+ Default path is _dir_of_phpdaemon/conf/phpdaemon.conf.php_
+
+* *path*
+ Path to [[Application Resolver]].
+
+* *ipc-wstate*
+ Path to IPC file. Write access required.
+ Default path is _/var/run/phpdaemon-wstate.ipc_
 
 h3. Master-related:
 
