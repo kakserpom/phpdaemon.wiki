@@ -1,0 +1,21 @@
+h3. Description
+
+This transport application provides WebSocket server for phpDaemon.
+
+h3. Options
+
+* *enable* (_0_)
+ Enables application
+* *listen* (_tcp://0.0.0.0_)
+ What to listen by server. Values are delimited by comma.
+ Allowed formats: _1.2.3.4[:65535]_ or _unix://path/to/file_
+* *listen-port* (_8047_)
+ What port to listen.
+* *max-allowed-packet* (_16k_)
+Limitation of maximum packet size.
+
+h3. Usage
+
+Your user application should get reference to instance of WebSocketServer and call addRoute() to add your route callbacks. Route's callback should return new instance of your class that inherits from WebSocketRoute and.defines the onFrame method. Inside of onFrame method you can access $this->client->sendFrame() to send frames to client.
+
+Look at [[Example of usage|http://github.com/kakserpom/phpdaemon/blob/master/app-examples/ExampleWebSocket.php]].
