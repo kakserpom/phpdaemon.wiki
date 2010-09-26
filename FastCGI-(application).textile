@@ -1,6 +1,6 @@
 h3. Description
 
-This application provides FastCGI server for phpDaemon.
+This transport application provides FastCGI server for phpDaemon.
 
 h3. Options
 
