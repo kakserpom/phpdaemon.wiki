@@ -36,12 +36,12 @@ h3. Связанные с мастер-процессом:
 || min-workers || число || 20 || Минимальное допустимое кол-во рабочих процессов.||
 || max-workers || число || 80 || Максимальное допустимое кол-во рабочих процессов..||
 || min-spare-workers || числоr || 20 || Минимальное количество простаивающих рабочих процессов: phpDaemon запустит дополнительный рабочие процессы когда нагрузка увеличится, чтобы простаивающих рабочих процессов было достаточно. Сверху ограничивается параметром max-workers.||
-|| max-spare-workers || число || 20 || Maximum number of spare workers: phpDaemon will shutdown extra workers when amount of requests reduces, but will keep number of spare workers equal to the specified level.||
-|| master-priorty || число || 100 || Priority of master process. ||
+|| max-spare-workers || число || 20 || Максимальное кол-во простаивающих рабочих процессов. phpDaemon выключит дополнительные рабочие процессы когда нагрузка спадёт.||
+|| master-priorty || число || 100 || Приоритет мастер-процесса. ||
 
-h3. Requests
+h3. Запросы
 
-|| *Option* || *Type* || *Default value* || *Description* ||
+|| *Опция* || *Тип* || *По-умолчанию* || *Описание* ||
 || chunk-size || size || 8k || Maximum size of response chunk passed to webserver. Pay attention to it if webserver has a small buffer size.||
 || max-concurrent-requests-per-worker || number || 1000 || Number of concurent requests that can be handled by a single worker. WARNING: If set to more than 1, it may increase number of responses server, but failed worker (on syntax error or similar) may lead to more than 1 failed request at once.||
 || ob-filter-auto || boolean || 1 || Enable default ob_ filter. ||
