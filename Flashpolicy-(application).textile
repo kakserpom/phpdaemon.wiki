@@ -1,0 +1,20 @@
+h3. Description
+
+This simple application provides Flashpolicy server for phpDaemon.
+
+h3. Options
+
+*Note:* always use prefix _mod-flashpolicy-_ before option name. Example: _mod-flashpolicy-listen_.
+
+* *enable* (_0_)
+ Enables application
+* *listen* (_tcp://127.0.0.1,unix:/tmp/phpdaemon.fcgi.sock_)
+ What to listen by server. Values are delimited by comma.
+ Allowed formats: _1.2.3.4[:65535]_ or _unix://path/to/file_
+* *listen-port* (_9000_)
+ What port to listen.
+* *file* (dir_of_phpdaemon/conf/crossdomain.xml)
+IPath to crossdomain.xml.
+
+h3. Usage
+...
