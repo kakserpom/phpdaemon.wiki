@@ -54,6 +54,7 @@ h3. Requests
 
 h3. Worker-related
 
+|| *Option* || *Type* || *Default value* || *Description* ||
 || chroot || string || / || Change root for worker. ||
 || cwd || string || . || Change current working directory for worker. ||
 || user || string || null || Username for workers. Set it to secure username, DO NOT USE root.||
