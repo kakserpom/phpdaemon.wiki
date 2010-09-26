@@ -54,8 +54,8 @@ h3. Requests
 
 h3. Worker-related
 
-|| chroot || string || / || Change root for application. ||
-|| cwd || string || . || Change current working directory for application. ||
+|| chroot || string || / || Change root for worker. ||
+|| cwd || string || . || Change current working directory for worker. ||
 || user || string || null || Username for workers. Set it to secure username, DO NOT USE root.||
 || group || string || null || Groupname for workers. Set it to secure groupname, DO NOT USE root.||
 || auto-gc || number || 1 || Enable garbage collector after each auto-gc number of requests. 0 disables garbage collector.||
