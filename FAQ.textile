@@ -2,7 +2,7 @@ h1. Frequently asked questions
 
 h3. How to execute a code with the given time delay? 
 
-If you want to create an event that runs periodically, you should to create a custom Request object add push it to the queue (pushRequest). We recommend you to save an object in property of the context (AppInstance/session...) for later manipulations (this property is myInterval in the following example).
+If you want to create an event that runs periodically, you should create a custom Request object and push it to the queue (pushRequest). We recommend you to save an object in property of the context (AppInstance/session...) for later manipulations (this property is myInterval in the following example).
 This is an example. At context of the init() method of your application:
 
 ```php5
@@ -25,4 +25,4 @@ class Example_Interval extends Request
 
 h3. How to make SSL server?
 
-SSL isn't support natively yet (according to libevent 2.0 is still beta), but you can use "Stunnel":http://www.stunnel.org/.
+SSL isn't supported natively yet (according to libevent 2.0 is still beta), but you can use "Stunnel":http://www.stunnel.org/.
