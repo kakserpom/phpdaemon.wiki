@@ -1,6 +1,6 @@
 h3. Description
 
-This is the FastCGI server for phpDaemon.
+This application provides FastCGI server for phpDaemon.
 
 h3. Options
 
@@ -21,3 +21,20 @@ h3. Options
  Temporary files prefix.
 * *sendfile-only-by-command*
  If sendfile is 1, enable sendfile behaviour only by FastCGI parameter _USE_SENDFILE_.
+
+h3. Usage
+
+Affter configuring phpDaemon you also should use web-server which supports FastCGI. If you not made your choice yet, we recommend [[nginx|http://wiki.nginx.org/Main]].
+
+Web-server may pass _APPNAME_ parameter to FastCGI server that determines Application name to handle the request. If this property isn't presented in request,FastCGi server shall try to determine application through _AppResolver_.
+
+Example of configuration:
+```nginx
+       location /Example/
+        {
+         fastcgi_pass 127.0.0.1:9000;
+         fastcgi_param APPNAME Example;
+         include fastcgi_params;
+        }
+```
+
