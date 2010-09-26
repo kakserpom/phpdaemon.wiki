@@ -16,7 +16,7 @@ h3. Options
 
 You can set these options using phpdaemon.conf.php and override it using command-line like this: --max-workers=1 .
 
-. Worker graceful restarting
+h3. Worker graceful restarting
 
 || *Option* || *Type* || *Default value* || *Description* ||
 || max-requests || number || 1k	|| Maximum number of requests the worker will serve before restart. 0 - infinite.||
