@@ -1,0 +1,35 @@
+[[Назад к оглавлению|Документация]]
+
+h2. Список встроенных приложений
+
+h3. Сервера:
+
+* [[FastCGI (приложение)]]
+* [[HTTP (приложение)]]
+* [[WebSocketServer (приложение)]]
+* [[FlashPolicy (приложение)]]
+* [[SocksServer (приложение)]]
+* [[MongoNode (приложение)]]
+* [[TelnetHoneypot (приложение)]]
+* [[LockServer (приложение)]]
+* [[DebugConsole (приложение)]]
+* [[RTEP (приложение)]]
+* [[MySQLProxy (приложение)]]
+
+h3. Клиенты:
+
+* [[GearmanNode (приложение)]]
+* [[LockClient (приложение)]]
+* [[MemcacheClient (приложение)]]
+* [[MongoClient (приложение)]]
+* [[MySQLClient (приложение)]]
+* [[PostgreSQLClient (приложение)]]
+* [[RTEPClient (приложение)]]
+
+h3. Web:
+
+* [[CGI (приложение)]]
+* [[FileReader (приложение)]]
+* [[InteractivePHP (приложение)]]
+* [[ServerStatus (приложение)]]
+* [[WebSocketOverCOMET (приложение)]]
