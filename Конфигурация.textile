@@ -46,22 +46,22 @@ h3. Запросы
 || max-concurrent-requests-per-worker || число || 1000 || Максимальное кол-во одновременно выполняемых запросов в одном рабочем процессе. ВНИМАНИЕ: если установлено больше одного, то это может повысить производительность, однако ошибки выполнения (напр. синтаксические). Могут повлиять на несколько запросов сразу.||
 || ob-filter-auto || boolean || 1 || Включить дефолтный ob_ фильтр. ||
 || expose || boolean || 1 || Включить заголовок X-Powered-By содержащий версию phpDaemon. ||
-|| keep-alive || time || 0s || Таймаут перед закрытием keep-alive соединения. WARNING: При задании значения отличного от 0, обратите внимание что nginx и некоторые другие НЕ ПОДДЕРЖИВАЮТ keep-alive соединения с FastCGI бекэндами. ||
+|| keep-alive || время || 0s || Таймаут перед закрытием keep-alive соединения. WARNING: При задании значения отличного от 0, обратите внимание что nginx и некоторые другие НЕ ПОДДЕРЖИВАЮТ keep-alive соединения с FastCGI бекэндами. ||
 || auto-read-body-file || boolean || 1 || Автоматически реагирует на FastCGI параметр REQUEST_BODY_FILE и читает тело запроса из файла, созданного веб-сервером. ||
 
 h3. Рабочие процессы
 
+|| *Опция* || *Тип* || *По-умолчанию* || *Описание* ||
 || chroot || string || / || Смена системного корня для рабочих процессов. ||
 || cwd || string || . || Задание рабочей директории для рабочих процессов. ||
 || user || string || null || Пользователь для рабочих процессов. Используйте безопасного пользователя, не используйте root, если не знаете что делаете.||
 || group || string || null || Группа для рабочих процессов. Используйте безопасную группу, не используйте root, если не знаете что делаете.||
-|| auto-gc || number || 1 || Enable garbage collector after each auto-gc number of requests. 0 disables garbage collector.||
+|| auto-gc || number || 1 || Включает сборщик мусора вызываемый каждые n запросов. 0 - выключает совсем.||
 
-h3. Logging-related:
+h3. Логирование:
 
-|| *Option* || *Type* || *Default value* || *Description* ||
-|| log-storage || string || /var/log/phpdaemon-%DATE=d.m.Y%.log || Path to log file. Metatag DATE is supported. ||
-|| logging || number || 1 || Log level. ||
-|| log-signals || boolean || 0 || DEBUG: Enable logging of SYSCTL signals.||
-|| log-errors || boolean || 1 || Enable logging of local errors such as Undefined route in WebSocketServer, etc. ||
-|| log-fastcgi-records || boolean || 0 || DEBUG: Enable logging of FastCGI requests.||
+|| *Опция* || *Тип* || *По-умолчанию* || *Описание* ||
+|| log-storage || строка || /var/log/phpdaemon.log || Путь к лог-файлу. Поддерживается мета-тег DATE: %DATE=d.m.Y% ||
+|| logging || число || 1 || Уровень логирования. ||
+|| log-signals || boolean || 0 || DEBUG: Включает логирование SYSCTL сигналов.||
+|| log-errors || boolean || 1 || Включает логирование локальных ошибок таких как  Undefined route in WebSocketServer, и т.д.. ||
