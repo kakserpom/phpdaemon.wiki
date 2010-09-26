@@ -1,0 +1,15 @@
+h2. List of built-in applications
+
+h3. Servers:
+
+* [[FastCGI (application)]]
+* [[HTTP (application)]]
+* [[WebSocketServer (application)]]
+* [[FlashPolicy (application)]]
+* [[SocksServer (application)]]
+* [[MongoNode (application)]]
+* [[TelnetHoneypot (application)]]
+* [[LockServer (application)]]
+* [[DebugConsole (application)]]
+* [[RTEP (application)]]
+* [[MySQLProxy (application)]]
