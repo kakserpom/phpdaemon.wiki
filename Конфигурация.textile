@@ -1,4 +1,4 @@
-h3. Задание приложения по-умолчанию
+h2. Задание приложения по-умолчанию
 
 После того как ты закончили [[установку|Установка]] и страничка-пример доступна, вы можете продолжить.
 
@@ -9,24 +9,24 @@ h3. Задание приложения по-умолчанию
 Если вы хотите чтобы ваше приложение было доступно по HTTP/FastCGI, вам нужно либо отредактировать свойство defaultApp в appResolver.php; либо заставить веб-сервер передавать параметр APPNAME со значением "yourapplication": в nginx вы можете указать fastcgi_param APPNAME "yourapplication"; (см. также http://wiki.nginx.org/NginxHttpFcgiModule).
 Также вы можете описать логику выбора приложения в методе getRequestRoute в файле conf/appResolver.conf.php.
 
-h3. Опции
+h2. Опции
 
-You can set these options using phpdaemon.conf.php and override it using command-line like this: --max-workers=1 .
+Вы можете устанавливать опции используя файл phpdaemon.conf.php и через командую строку при запуске, например: --max-workers=1 . Командная строка в данном случае имеет приоритет.
 
-. Worker graceful restarting
+h3. Плавный перезапуск рабочих процессов
 
-|| *Option* || *Type* || *Default value* || *Description* ||
-|| max-requests || number || 1k	|| Maximum number of requests the worker will serve before restart. 0 - infinite.||
-|| max-memory-usage || size || 0b || Permitted maximum amount of allocated memory. Worker will restart if application consumed more memory by the end of request. ||
-|| max-idle || time || 0s || Worker will restart when idle for more than max-idle ||
+|| *Опция* || *Тип* || *По-умолчанию* || *Описание* ||
+|| max-requests || число || 1k	|| Максимальное количество запросов перед перезапуском рабочего процесса..0 - неограничено.||
+|| max-memory-usage || размер || 0b || Максимальный допустимый порог потребления памяти. ||
+|| max-idle || time || 0s || Максимальное время простоя перед перезапуском. ||
 
-h3. Main pathes
+h3. Основные пути
 
-|| *Option* || *Type* || *Default value* || *Description* ||
-|| pid-file || string || /var/run/phpdaemon.pid || Path to pid-file. Make sure write access is available. ||
-|| config-file || string || dir_of_phpdaemon/conf/phpdaemon.conf.php || Path to configuration file. ||
-|| path	|| string || || Path to Application Resolver.||
-|| ipc-wstate || string	|| /var/run/phpdaemon-wstate.ipc || Path to IPC file. Write access required. ||
+|| *Опция* || *Тип* || *По-умолчанию* || *Описание* ||
+|| pid-file ||  строка || /var/run/phpdaemon.pid ||  Путь к pid-файлу. Убедитесь что имеется доступ на запись. ||
+|| config-file || строка || dir_of_phpdaemon/conf/phpdaemon.conf.php || Путь к файлу конфигурации. ||
+|| path	|| строка || || Путь к Application Resolver.||
+|| ipc-wstate || строка || /var/run/phpdaemon-wstate.ipc || Путь к IPC-файлу. Необходим доступ на запись. ||
 
 h3. Master-related:
 
