@@ -64,7 +64,7 @@ h3. Worker-related
 h3. Logging-related:
 
 || *Option* || *Type* || *Default value* || *Description* ||
-|| log-storage || string || /var/log/phpdaemon.log || Path to log file. Metatag DATE is supported: %DATE=d.m.Y% ||
+|| log-storage || string || /var/log/phpdaemon.log || Path to log file. Metatag DATE is supported: %%DATE=d.m.Y%% ||
 || logging || number || 1 || Log level. ||
 || log-signals || boolean || 0 || DEBUG: Enable logging of SYSCTL signals.||
 || log-errors || boolean || 1 || Enable logging of local errors such as Undefined route in WebSocketServer, etc. ||
