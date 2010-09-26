@@ -34,9 +34,9 @@ Example of configuration:
 ```nginx
 location /Example/
 {
-      fastcgi_pass 127.0.0.1:9000;
-      fastcgi_param APPNAME Example;
-      include fastcgi_params;
- }
+    fastcgi_pass 127.0.0.1:9000;
+    fastcgi_param APPNAME Example;
+    include fastcgi_params;
+}
 ```
 
