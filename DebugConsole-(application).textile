@@ -1,0 +1,32 @@
+h3. Description
+
+This transport application provides interactive debug console for phpDaemon.
+
+h3. Options
+
+*Note:* always use prefix _mod-debugconsole-_ before option name. Example: _mod-debugconsole-listen_.
+
+* *enable* (_0_)
+ Enables application.
+* *listen* (_tcp://0.0.0.0_)
+ What to listen by server. Values are delimited by comma.
+ Allowed formats: _1.2.3.4[:65535]_ or _unix://path/to/file_
+* *listen-port* (_8818_)
+ What port to listen.
+* *passphrase* (_secret_)
+Password for authentication.
+
+h3. Usage
+
+[root@gf-home-server ~]# telnet 127.0.0.1 8818
+Trying 127.0.0.1...
+Connected to 127.0.0.1.
+Escape character is '^]'.
+Welcome! DebugConsole for phpDaemon.
+
+login secret
+OK.
+eval echo 123;
+123
+
+
