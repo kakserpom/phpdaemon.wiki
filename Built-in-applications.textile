@@ -1,4 +1,4 @@
-[[Back to Table of contents|ToC]]
+[[Back to Table of contents|Documentation]]
 
 h2. List of built-in applications
 
