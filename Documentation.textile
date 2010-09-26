@@ -4,6 +4,6 @@ You're welcome to [[our discussion|http://groups.google.com/group/phpdaemon]].
 
 h3. Table of contents:
 
-* *[[Installation]]
-* *[[Configuration]]
-* *[[Built-in applications]]
+* [[Installation]]
+* [[Configuration]]
+* [[Built-in applications]]
