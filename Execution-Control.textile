@@ -1,5 +1,3 @@
-List of SYSCTL and command-line options. 
-
 h3. Stop daemon
 
  * SYSCTL: SIGINT, SIGTERM, SIGQUIT 
