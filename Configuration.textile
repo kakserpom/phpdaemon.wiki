@@ -18,10 +18,15 @@ You can set these options using phpdaemon.conf.php and override it using command
 
 h3. Worker graceful restarting
 
-|| *Option* || *Type* || *Default value* || *Description* ||
-|| max-requests || number || 1k	|| Maximum number of requests the worker will serve before restart. 0 - infinite.||
-|| max-memory-usage || size || 0b || Permitted maximum amount of allocated memory. Worker will restart if application consumed more memory by the end of request. ||
-|| max-idle || time || 0s || Worker will restart when idle for more than max-idle ||
+* *max-requests*
+ Maximum number of requests the worker to serve before restart. 0 - infinite.
+ Default is 1000 requests
+
+* *max-memory-usage*
+ Permitted maximum amount of allocated memory. Worker will restart if application consumed more memory by the end of request.
+
+* *max-idle*
+ Worker will restart when idle for more than max-idle value.
 
 h3. Main pathes
 
