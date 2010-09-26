@@ -28,7 +28,7 @@ h3. Usage
 
 Affter configuring phpDaemon you also should use web-server which supports FastCGI. If you not made your choice yet, we recommend [[NGINX|http://wiki.nginx.org/Main]].
 
-Web-server may pass _APPNAME_ parameter to FastCGI server that determines Application name to handle the request. If this property isn't presented in request,FastCGi server shall try to determine application through _AppResolver_.
+Web-server may pass _APPNAME_ parameter to FastCGI server that determines Application name to handle the request. If this property isn't presented in request, FastCGI server shall try to determine application through _AppResolver_.
 
 Example of NGINX configuration:
 ```nginx
