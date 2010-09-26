@@ -1,0 +1,11 @@
+* *Igor "sllentroach" Kalashnikov* - active project team member
+Code formatting, some bugfixes, WIKI-ninja.
+
+* *Sergey "sk" Kurtsev* - inactive
+WIKI contributions.
+
+* *Dmitry "viplifes"* - active project team member and user.
+Clientside connector "websocket" was done by Dmitry. He also reported several important bugs.
+
+* *kak.serpom.po.yaitsam@gmail.com* - active maintainer
+The rest.
