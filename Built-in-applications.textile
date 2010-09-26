@@ -24,7 +24,7 @@ h3. Clients:
 * [[PostgreSQLClient (application)]]
 * [[RTEPClient (application)]]
 
-.h3. Web:
+h3. Web:
 
 * [[CGI (application)]]
 * [[FileReader (application)]]
