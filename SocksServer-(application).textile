@@ -24,4 +24,4 @@ Password for authentication.
 
 h3. Usage
 
-...
+Third-party applications that support protocol Socks may use this server.
