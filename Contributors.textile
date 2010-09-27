@@ -1,5 +1,5 @@
 * *Igor "sllentroach" Kalashnikov* - active project team member
-Code formatting, some bugfixes, WIKI-ninja.
+Code formatting, some bugfixes, WIKI-ninja, Grammar nazi.
 
 * *Sergey "sk" Kurtsev* - inactive
 WIKI contributions.
