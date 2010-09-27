@@ -18,4 +18,4 @@ h3. Использование
 
 Ваше приложение должно получать ссылку на экземпляр WebSocketServer и вызывать addRoute() для добавления своих путей. Callback-функция пути должна возвращать новый экземпляр вашего класса, который наследуется от WebSocketRoute и определяет метод onFrame. Внутри метода onFrame мы можете обращаться к $this->client->sendFrame() для отправки пакетов клиенту.
 
-Посмотрите [[Example of usage|http://github.com/kakserpom/phpdaemon/blob/master/app-examples/ExampleWebSocket.php]].
+Посмотрите на [[Пример использования|http://github.com/kakserpom/phpdaemon/blob/master/app-examples/ExampleWebSocket.php]].
