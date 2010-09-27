@@ -4,7 +4,7 @@
 * *Сергей "sk" Куртцев* - неактивный
 WIKI-вклад.
 
-* *Dmitry "viplifes"* - active project team member and user.
+* *Дмитрий "viplifes"* - активный участник проекта и пользователь.
 Коннект клиентской части "websocket" сделан Дмитрием. Он также сообщил о нескольких серьезных недочетах.
 
 * *kak.serpom.po.yaitsam@gmail.com* - active maintainer
