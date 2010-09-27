@@ -7,7 +7,7 @@ h3. Options
 *Note:* always use prefix _mod-http-_ before option name. Example: _mod-http-listen_.
 
 * *enable* (_0_)
- Enables application
+ Enables application.
 * *listen* (_tcp://0.0.0.0_)
  What to listen by server. Values are delimited by comma.
  Allowed formats: _1.2.3.4[:65535]_ or _unix://path/to/file_
