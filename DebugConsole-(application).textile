@@ -1,6 +1,6 @@
 h3. Description
 
-This transport application provides interactive debug console for phpDaemon.
+This application provides interactive debug console for phpDaemon.
 
 h3. Options
 
