@@ -9,8 +9,8 @@ h3. Опции
 * *enable* (_0_)
 Включает приложение.
 * *listen* (_tcp://0.0.0.0_)
- What to listen by server. Values are delimited by comma.
- Allowed formats: _1.2.3.4[:65535]_ or _unix://path/to/file_
+ Список адресов которые слушает сервер. Разделяются запятой.
+Допустимый формат: _tcp://1.2.3.4[:65535]_
 * *listen-port* (_843_)
 Порт по-умолчанию.
 * *file* (dir_of_phpdaemon/conf/crossdomain.xml)
