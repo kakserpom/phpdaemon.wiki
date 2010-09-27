@@ -24,15 +24,15 @@ h3. Опции
 * *sendfile-only-by-command* (_0_)
 Если параметр sendfile включен, включает механизм sendfile только если есть FastCGI-параметр  _USE_SENDFILE_.
 * *keep-alive* (_0s_)
-Таймаут бездействия перед закрытием keep-alive соединения. ПРЕДУПРЕЖДЕНИЕ: Если вы используете значение отличное от 0, учтите что nginx и некоторые другие web-сервера НЕ ПОДДЕРЖИВАЮТ keep-alive соединения с FastCGI-бекэндами..
+Таймаут бездействия перед закрытием keep-alive соединения. ПРЕДУПРЕЖДЕНИЕ: Если вы используете значение отличное от 0, учтите что nginx и некоторые другие веб-сервера НЕ ПОДДЕРЖИВАЮТ keep-alive соединения с FastCGI-бекэндами..
 
-h3. Usage
+h3. Использование
 
-Affter configuring phpDaemon you also should use web-server which supports FastCGI. If you not made your choice yet, we recommend [[NGINX|http://wiki.nginx.org/Main]].
+После конфигурирования phpDaemon вам также следует задействовать веб-сервер, который поддерживает FastCGI. Если вы еще не сделали выбор в пользу одного из них, мы советуем [[NGINX|http://wiki.nginx.org/Main]].
 
-Web-server may pass _APPNAME_ parameter to FastCGI server that determines Application name to handle the request. If this property isn't presented in request, FastCGI server shall try to determine application through _AppResolver_.
+Веб-сервер может передавать FastCGI-серверу параметр _APPNAME_, который содержит название приложения которое должно обработать данный запрос. Если параметр не передан, FastCGI-сервер попробует определить это через _AppResolver_.
 
-Example of NGINX configuration:
+Пример конфигурации NGINX:
 ```nginx
 location /Example/
 {
