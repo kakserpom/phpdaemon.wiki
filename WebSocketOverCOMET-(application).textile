@@ -4,7 +4,7 @@ This web-application provides abstract transport layer for WebSocketServer using
 
 h3. Options
 
-*Note:* always use prefix _mod-fastcgi-_ before option name. Example: _mod-fastcgi-listen_.
+*Note:* always use prefix _mod-websocketovercomet_ before option name. Example: _mod-websocketovercomet-enable_.
 
 * *enable* (_0_)
  Enables application.
