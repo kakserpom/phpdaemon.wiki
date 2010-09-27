@@ -5,10 +5,10 @@ This transport application provides WebSocket server for phpDaemon.
 h3. Options
 
 * *enable* (_0_)
- Enables application
+ Enables application.
 * *listen* (_tcp://0.0.0.0_)
  What to listen by server. Values are delimited by comma.
- Allowed formats: _1.2.3.4[:65535]_ or _unix://path/to/file_
+ Allowed formats: _tcp://1.2.3.4[:65535]_ or _unix:/path/to/file_
 * *listen-port* (_8047_)
  What port to listen.
 * *max-allowed-packet* (_16k_)
