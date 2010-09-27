@@ -14,7 +14,7 @@ h3. Options
 * *listen-port* (_9000_)
  What port to listen.
 * *file* (dir_of_phpdaemon/conf/crossdomain.xml)
-IPath to crossdomain.xml.
+Path to crossdomain.xml.
 
 h3. Usage
 ...
