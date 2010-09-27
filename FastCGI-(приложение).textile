@@ -10,7 +10,7 @@ h3. Опции
 Включает приложение.
 * *listen* (_tcp://127.0.0.1,unix:/tmp/phpdaemon.fcgi.sock_)
 Какие адреса слушать, через запятую.
- Allowed formats: _1.2.3.4[:65535]_ or _unix://path/to/file_
+ Allowed formats: _tcp://1.2.3.4[:65535]_ or _unix:/path/to/file_
 * *listen-port* (_9000_)
 Порт по-умолчанию.
 * *allowed-clients* (_127.0.0.1_)
