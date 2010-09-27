@@ -4,6 +4,9 @@ Code formatting, some bugfixes, WIKI-ninja, Grammar nazi.
 * *Sergey "sk" Kurtsev* - inactive
 WIKI contributions.
 
+* *Alexey Solomin* - inactive
+WIKI contributions.
+
 * *Dmitry "viplifes"* - active project team member and user.
 Clientside connector "websocket" was done by Dmitry. He also reported several important bugs.
 
