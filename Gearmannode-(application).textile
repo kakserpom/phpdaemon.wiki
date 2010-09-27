@@ -4,7 +4,7 @@ This application provides a client for [[Gearman|http://gearman.org/]].
 
 h3. Requirements
 
-It requires installed [[pecl/gearman|http://pecl.php.net/package/gearman]]
+It requires installed [[pecl/gearman|http://pecl.php.net/package/gearman]].
 
 h3. Options
 
