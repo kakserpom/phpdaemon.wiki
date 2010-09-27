@@ -1,4 +1,4 @@
-* *Igor "sllentroach" Kalashnikov* - active project team member
+* *Igor ".silent" Kalashnikov* - active project team member
 Code formatting, some bugfixes, WIKI-ninja, Grammar nazi.
 
 * *Sergey "sk" Kurtsev* - inactive
