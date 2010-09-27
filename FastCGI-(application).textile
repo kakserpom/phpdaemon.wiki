@@ -2,6 +2,9 @@ h3. Description
 
 This transport application provides FastCGI server for phpDaemon.
 
+h3. Requirements
+It requires installed [[pecl/gearman|http://pecl.php.net/package/gearman]]
+
 h3. Options
 
 *Note:* always use prefix _mod-fastcgi-_ before option name. Example: _mod-fastcgi-listen_.
