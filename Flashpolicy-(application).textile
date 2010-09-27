@@ -7,14 +7,14 @@ h3. Options
 *Note:* always use prefix _mod-flashpolicy-_ before option name. Example: _mod-flashpolicy-listen_.
 
 * *enable* (_0_)
- Enables application
+ Enables application.
 * *listen* (_tcp://0.0.0.0_)
  What to listen by server. Values are delimited by comma.
  Allowed format: _tcp://1.2.3.4[:65535]_.
 * *listen-port* (_843_)
  What port to listen.
 * *file* (dir_of_phpdaemon/conf/crossdomain.xml)
-Path to crossdomain.xml.
+ Path to crossdomain.xml.
 
 h3. Usage
 ...
