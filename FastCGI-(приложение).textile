@@ -1,0 +1,43 @@
+h3. Описание
+
+Это транспортное приложение представляет FastCGI сервер для phpDaemon.
+
+h3. Опции
+
+*Замечание:* всегда используйте префикс _mod-fastcgi-_ перед названием опции. Пример: _mod-fastcgi-listen_.
+
+* *enable* (_0_)
+Включает приложение.
+* *listen* (_tcp://127.0.0.1,unix:/tmp/phpdaemon.fcgi.sock_)
+Какие сервера использовать, через запятую.
+ Allowed formats: _1.2.3.4[:65535]_ or _unix://path/to/file_
+* *listen-port* (_9000_)
+Порт по-умолчанию.
+* *allowed-clients* (_127.0.0.1_)
+ IP адреса (через запятую) которым позволено делать запросы. CIDR-маски поддерживаются.
+* *sendfile* (_0_)
+Когда параметр включен, тело ответа будет записываться во временный файл. Имя будет передано веб-серверу в заголовке X-Sendfile. Это поведение поддерживается lighttpd. FastCGI-параметр _DONT_USE_SENDFILE_ снимает действие этой опции.
+* *sendfile-dir* (_/dev/shm_)
+Путь к папке с временными файлами.
+* *sendfile-prefix* (_fcgi-_)
+Префикс к временным файлам.
+* *sendfile-only-by-command* (_0_)
+Если параметр sendfile включен, включает механизм sendfile только если есть FastCGI-параметр  _USE_SENDFILE_.
+* *keep-alive* (_0s_)
+Таймаут бездействия перед закрытием keep-alive соединения. ПРЕДУПРЕЖДЕНИЕ: Если вы используете значение отличное от 0, учтите что nginx и некоторые другие web-сервера НЕ ПОДДЕРЖИВАЮТ keep-alive соединения с FastCGI-бекэндами..
+
+h3. Usage
+
+Affter configuring phpDaemon you also should use web-server which supports FastCGI. If you not made your choice yet, we recommend [[NGINX|http://wiki.nginx.org/Main]].
+
+Web-server may pass _APPNAME_ parameter to FastCGI server that determines Application name to handle the request. If this property isn't presented in request, FastCGI server shall try to determine application through _AppResolver_.
+
+Example of NGINX configuration:
+```nginx
+location /Example/
+{
+    fastcgi_pass unix:/tmp/phpdaemon.fcgi.sock;
+    fastcgi_param APPNAME Example;
+    include fastcgi_params;
+}
+```
