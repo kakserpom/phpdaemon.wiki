@@ -17,4 +17,5 @@ h3. Options
  Path to crossdomain.xml.
 
 h3. Usage
-...
+
+This application should be enabled if you want to establish connections with server from Flash applications.
