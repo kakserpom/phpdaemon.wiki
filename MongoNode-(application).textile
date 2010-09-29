@@ -21,4 +21,4 @@ By default:
 
 If object has property "_key" it's serialized value is going to Memcache's key named as defined in value of _key. When object is removed from MongoDB, it is removed from Memcache.
 
-If object has property "_ev" it's value is going to RTEP event named as defined in value of _key.
+If object has property "_ev" it's value is going to RTEP event named as defined in value of _ev.
