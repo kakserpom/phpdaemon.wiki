@@ -10,7 +10,7 @@ WIKI contributions.
 * *Dmitry "viplifes"*
 Clientside connector "websocket" was done by Dmitry. He also reported several important bugs.
 
-* *Igor ".silent" Kalashnikov* active
+* *Igor ".silent" Kalashnikov*
 Code formatting, some bugfixes, WIKI contributions
 
 * *Sergey "sk" Kurtsev*
