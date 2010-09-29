@@ -1,6 +1,6 @@
 h3. Description
 
-This application provides a replication node of [[MongoDB|http://mongodb.org/]]. It makes possible to setup arbitraty hooks on adding/changing/removing any objects.
+This application provides a replication node of [[MongoDB|http://mongodb.org/]]. It makes possible to setup arbitrary hooks on adding/changing/removing any objects.
 
 h3. Requirements
 
