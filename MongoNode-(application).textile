@@ -4,7 +4,7 @@ This application provides a replication node for [[MongoDB|http://mongodb.org/]]
 
 h3. Requirements
 
-It requires installed [[pecl/mongo|http://pecl.php.net/package/mongo]] and [MongoClient-(application)] turned on.
+It requires installed [[pecl/mongo|http://pecl.php.net/package/mongo]] and phpdaemon/[[MongoCllient|MongoClient (application)]] turned on.
 
 h3. Options
 
