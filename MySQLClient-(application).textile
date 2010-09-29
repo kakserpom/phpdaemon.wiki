@@ -27,6 +27,7 @@ and use it as described bellow.
 
 
 h4. Preparing connection object
+
 ```php
 /*
   @method getConnection
@@ -35,9 +36,20 @@ h4. Preparing connection object
   @return integer Connection's ID.
 */
 ```
+
 You should get MySQLClientSession object through @$MySQLClient->getConnection()@, then you can set the context property to your current request/session object or something. 
 
-
+Then, use
+```php
+	$this->sql->onConnected(
+				function($sql, $success) {
+					if (!$success) {
+						return;
+					}
+					// your connection-dependent code
+				}
+			);
+```
 h4. Examples
 
 [[ExampleWithMySQL.php|http://github.com/kakserpom/phpdaemon/blob/master/app-examples/ExampleWithMySQL.php]]
