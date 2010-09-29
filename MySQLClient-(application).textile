@@ -27,12 +27,14 @@ and use it as described bellow.
 
 
 h4. Preparing connection object
-
+```php
+/*
   @method getConnection
   @description Establishes connection.
   @param string Optional. Address.
   @return integer Connection's ID.
-
+*/
+```
 You should get MySQLClientSession object through @$MySQLClient->getConnection()@, then you can set the context property to your current request/session object or something. 
 
 
