@@ -11,12 +11,18 @@ bc. overlays  : http://www.gentoo.org/proj/en/overlays/repositories.xml
 
 Then you need to fetch layman overlays list with
 
-bc. sudo layman -L
+```console
+sudo layman -L
+```
 
 And then you can add overlay:
 
-bc. sudo layman -a phpdaemon
+```console
+sudo layman -a phpdaemon
+```
 
 Final step is simply run
 
-bc. emerge phpdaemon
+```console
+emerge phpdaemon
+```
