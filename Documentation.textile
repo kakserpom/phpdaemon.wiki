@@ -14,4 +14,4 @@ h3. Table of contents:
 * [[Publications]]
 * [[FAQ]]
 * [[Roadmap]]
-* [[Contributors]]
+* [[Credits]]
