@@ -8,7 +8,7 @@ It requires installed [[pecl/gearman|http://pecl.php.net/package/gearman]].
 
 h3. Options
 
-*Note:* always use prefix _mod-gearmannode-_ before option name. Example: _mod-gearmannode-listen_.
+*Note:* always use prefix _mod-gearmannode-_ before option name. Example: _mod-gearmannode-enable_.
 
 * *enable* (_0_)
  Enables application.
