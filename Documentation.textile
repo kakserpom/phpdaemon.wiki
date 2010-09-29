@@ -4,7 +4,9 @@ You're welcome to [[our discussion|http://groups.google.com/group/phpdaemon]].
 
 h3. Table of contents:
 
-* [[Installation]]
+* Installation
+** [[Common way|Installation (common)]]
+** [[Gentoo Linux|Installation (Gentoo Linux)]]
 * [[Configuration]]
 * [[Execution Control]]
 * [[Built-in applications]]
