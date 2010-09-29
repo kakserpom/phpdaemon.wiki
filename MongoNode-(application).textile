@@ -1,0 +1,24 @@
+h3. Description
+
+This application provides a replication node for [[MongoDB|http://mongodb.org/]]. It makes possible to setup arbitraty hooks on adding/changing/removing any objects.
+
+h3. Requirements
+
+It requires installed [[pecl/mongo|http://pecl.php.net/package/mongo]] and [MongoClient-(application)] turned on.
+
+h3. Options
+
+*Note:* always use prefix _mod-mongonode-_ before option name. Example: _mod-mongonode-enable_.
+
+* *enable* (_0_)
+ Enables application.
+
+h3. Usage
+
+When MongoNode turned on, it receives new changes in database immedeately.
+
+By default:
+
+If object has property "_key" it's serialized value is going to Memcache's key named as defined in value of _key. When object is removed from MongoDB, it is removed from Memcache.
+
+If object has property "_ev" it's value is going to RTEP event named as defined in value of _key.
