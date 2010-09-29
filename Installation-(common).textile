@@ -2,26 +2,34 @@ h3. Step 1. Download.
 
 Unpack the archive to destination folder or grub repository: 
 
-bc. tar xzf phpdaemon*.tar.gz
+```console
+tar xzf phpdaemon*.tar.gz
+```
 
 or 
 
-bc. git clone git://github.com/kakserpom/phpdaemon.git $path
+```console
+git clone git://github.com/kakserpom/phpdaemon.git $path
+```
 
 Note that $path must be replaced with path you like to install phpDaemon. 
 
 h3. Step 2. Install.
 
-bc. chmod +x $path/bin/phpdaemon
+```console
+chmod +x $path/bin/phpdaemon
+```
 
 Make sure that /usr/bin/php linked to PHP 5 CLI. 
 
 Make sure that PHP >= 5.3 compiled with '--enable-pcntl' '--enable-shmop' '--enable-sockets'. 
 For FreeBSD: make sure that PHP compiled with '--enable-ctype'.
 
-bc. pecl install libevent
+```console
+pecl install libevent
 ln -s $path/bin/phpdaemon /usr/bin/phpd
 phpd start
+```
 
 Now it should be running if no troubles hapenned. 
 
