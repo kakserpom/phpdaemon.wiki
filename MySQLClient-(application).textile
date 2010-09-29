@@ -62,7 +62,7 @@ h4. Doing queries
 					);
 ```
 
-When callback-function called, $sql->context holds your object if you set it before. $sql->resultRows holds result as array of associative arrays. $sql->resultFields holds fields array of associative arrays.
+When callback-function called, @$sql->context@ holds your object if you set it before. @$sql->resultRows@ holds result as array of associative arrays. @$sql->resultFields@ holds fields array of associative arrays.
 
 
 h4. Examples
