@@ -1,0 +1,17 @@
+h3. Project leader
+
+* *Zorin Vasily*
+
+h3. Contributors
+
+* *Alexey Solomin* 
+WIKI contributions.
+
+* *Dmitry "viplifes"*
+Clientside connector "websocket" was done by Dmitry. He also reported several important bugs.
+
+* *Igor ".silent" Kalashnikov* active
+Code formatting, some bugfixes, WIKI contributions
+
+* *Sergey "sk" Kurtsev*
+WIKI contributions.
