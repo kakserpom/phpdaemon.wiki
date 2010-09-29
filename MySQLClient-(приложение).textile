@@ -22,7 +22,8 @@ h3. Опции
 
 h3. Использование
 
-В вашем приложении вам следует получать объект MySQLClient посредством @Daemon::$appResolver->getInstanceByAppName('MySQLClient')@
+В вашем приложении вам следует получать объект MySQLClient посредством
+@Daemon::$appResolver->getInstanceByAppName('MySQLClient')@
 и использовать как описано ниже.
 
 h4. Подготовка объекта соединения.
