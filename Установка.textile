@@ -1,4 +1,4 @@
-*Предисловие*
+h3. Предисловие
 
 В данном руководстве даны рекомендации для debian-like систем, в частности стартовые скрипты и некоторые используемые пути.
 В вашем конкретном случае установка может несколько отличаться.
@@ -12,8 +12,7 @@
 
 Это учтено и в представленных стартовых скриптах.
 
-
-*Инсталляция и запуск phpDaemon*
+h3. Инсталляция и запуск phpDaemon
 
 Для работы phpDaemon нам потребуются:
 
@@ -21,15 +20,13 @@
 * libevent (Библиотека передачи событий)
 * php >=5.3 (Интерпретатор php)
 
-*Установка и конфигурация php*
+h3. Установка и конфигурация php
 
 Версия интерпретатора php, с которой будет работать phpDaemon, должна быть равной или больше 5.3
 Его необходимо собрать со следующими ключами:
  ‘—enable-pcntl’ ‘—enable-shmop’ ‘—enable-sockets’
 
-Рекомендуемая нами конфигурация php (файл go.sh):
-
-
+Рекомендуемая нами конфигурация php:
 
 bc. #!/bin/sh
 DEST_PATH=/usr
@@ -68,59 +65,71 @@ DEST_PATH=/usr
 --with-pcre-regex \
 --enable-shmop 
 
+Данный скрипт создадим в папке исходников php, рядом с configure, установим права и запускаем: 
 
-
-Данный скрипт копируем в директорию исходников php, рядом с configure, устанавливаем права: 
-
-<span style="color: green">chmod +x go.sh</span> и запускаем.
-После - <span style="color: green">make && make install</span>
+```console
+chmod +x go.sh
+make && make install
+```
 
 Если всё прошло нормально, то версию CLI интерпретатора php необходимо слинковать с /usr/bin/php
 
 Если даём команду:
 
-<span style="color: green">/usr/bin/php --version</span>
+```console
+/usr/bin/php --version
+```
 
 то должны получить примерно такое:
 
+```console
 PHP 5.3.2 (cli) (built: Mar 11 2010 20:17:27)
 Copyright (c) 1997-2010 The PHP Group
 Zend Engine v2.3.0, Copyright (c) 1998-2010 Zend Technologies
+```
 
-*Установка библиотеки libevent*
+h3. Установка библиотеки libevent
 
-Самый простой способ установить её через pecl, дав команду
-pecl install libevent. Но там может находиться версия, которая меньше или равна 0.0.2
+Самый простой способ установить её через pecl:
 
-В этом случае библиотеку следует установить из исходников:
+```console
+pecl install libevent
+```
 
-Взять можно отсюда (stable):
-"http://www.monkey.org/~provos/libevent/":http://www.monkey.org/~provos/libevent/
+Свежую версию можно собрать из из "исходников":http://www.monkey.org/~provos/libevent/.
 
 После сборки и установки библиотеки, необходимо в __php.ini__ прописать следующую строчку, если её нет в наличии:
 
-<span style="color: green">extension=libevent.so</span>
+bc. extension=libevent.so
 
-__*Рекомендуется установить proctitle*__
+h3. Рекомендуется установить *proctitle*
 
 Даём команду:
-<span style="color: green">pecl install proctitle</span>
+
+```console
+pecl install proctitle
+```
 
 Установка самого phpDaemon
-<span style="color: green">
+
+```console
 cd /usr/local
 git clone git://github.com/kakserpom/phpdaemon.git
-</span><span style="color: green">
 chmod +x phpdaemon/bin/phpdaemon
 ln -s /usr/local/phpdaemon/bin/phpdaemon /usr/bin/phpd
-</span>
-Для DEBIAN-like!
-<span style="color: green">
+```
+
+Для DEBIAN-like:
+
+```console
 ln -s /usr/bin/phpd /etc/init.d/phpd
 update-rc.d defaults phpd
-</span>
+```
+
 Стартует демон командой:
-<span style="color: green">
+
+```console
 phpd start
-</span>
+```
+
 Демон запущен и готов к работе.
