@@ -14,7 +14,7 @@ h3. Options
  Enables application.
 * *server* (_mysql://root@127.0.0.1_)
  What servers to use. Values are delimited by comma.
- Allowed format: mysql://[_username_[:_password_]]@_hostname_.
+ Allowed format: mysql://[_username_[:_password_]]@_hostname_[:_port_].
 * *port* (_3306_)
 Default port.
 * *protologging* (_0_)
