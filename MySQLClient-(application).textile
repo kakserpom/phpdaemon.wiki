@@ -50,6 +50,21 @@ Then, use
 				}
 			);
 ```
+
+h4. Doing queries
+
+```php
+					$sql->query('SHOW VARIABLES', 
+						function($sql, $success) {
+							$sql->context->queryResult = $sql->resultRows; // save the result
+							$sql->context->wakeup(); // wake up the request immediately
+						}
+					);
+```
+
+When callback-function called, $sql->context holds your object if you set it before. $sql->resultRows holds result as array of associative arrays. $sql->resultFields holds fields array of associative arrays.
+
+
 h4. Examples
 
 [[ExampleWithMySQL.php|http://github.com/kakserpom/phpdaemon/blob/master/app-examples/ExampleWithMySQL.php]]
