@@ -25,7 +25,7 @@ h3. Клиенты:
 * [[MySQLClient|MySQLClient (приложение)]]
 * [[PostgreSQLClient|PostgreSQLClient (приложение)]]
 * [[RTEPClient|RTEPClient (приложение)]]
-* [[AsteriskDriver (приложение)]]
+* [[RTEPClient|AsteriskDriver (приложение)]]
 
 h3. Web:
 
