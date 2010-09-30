@@ -1,5 +1,7 @@
 h1. Frequently asked questions
 
+Here we are trying to collect user frequently asked questions. If you have one - please contact us.
+
 h2. How to execute a code with the given time delay? 
 
 If you want to create an event that runs periodically, you should create a custom _Request_ object and push it to the queue (_pushRequest_). We recommend you to save an object in property of the context (AppInstance/session...) for later manipulations (this property is _myInterval_ in the following example).
