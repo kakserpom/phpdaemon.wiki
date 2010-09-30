@@ -35,7 +35,7 @@ Now it should be running if no troubles hapenned.
 
 We recommend to install 'proctitle' from PECL (this extension allows to set human-readable titles of processes). 
 
-We also recommend to install 'runkit' from PECL (you _HAVE TO_ use "unofficial package":http://github.com/zenovich/runkit, official pecl version is very old and buggy). Compile PHP with '--enable-maintainer-zts' (very important).
+We also recommend to install 'runkit' from PECL (you _HAVE TO_ use "unofficial package":http://github.com/zenovich/runkit, official pecl version is very old and buggy).
 
 bc. pecl install proctitle
 
