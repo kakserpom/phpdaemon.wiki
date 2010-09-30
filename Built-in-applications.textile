@@ -30,8 +30,8 @@ h3. Clients:
 
 h3. Web:
 
-* [[CGI (application)]]
-* [[FileReader (application)]]
-* [[InteractivePHP (application)]]
-* [[ServerStatus (application)]]
-* [[WebSocketOverCOMET (application)]]
+* [[CGI|CGI (application)]]
+* [[FileReader|FileReader (application)]]
+* [[InteractivePHP|InteractivePHP (application)]]
+* [[ServerStatus|ServerStatus (application)]]
+* [[WebSocketOverCOMET|WebSocketOverCOMET (application)]]
