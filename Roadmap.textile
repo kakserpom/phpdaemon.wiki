@@ -1,11 +1,11 @@
 *Sorted by descending priority:*
 
-Coming soon (one or several days):
-- Fix network DoS.
-- Redis client.
-- Max. conn. in mysql/postgres/memcache
-- SharedObject for WebSocket. 
+Coming soon:
 
-Coming later:
-- CGI max. proc.
-- CGI keep-alive
+* New config format
+* Fix network DoS.
+* Redis client.
+* Max. conn. in mysql/postgres/memcache
+* SharedObject for WebSocket. 
+* CGI max. proc.
+* CGI keep-alive
