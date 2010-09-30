@@ -1,9 +1,3 @@
-*Russian*:
-
-* <a href="http://habrahabr.ru/blogs/webdev/94921/">WebSocket: будущее уже здесь! </a>
-* <a href="http://habrahabr.ru/blogs/php/91014/">phpDaemon: хорошие новости</a>
-* <a href="http://habrahabr.ru/blogs/php/79377/">phpDaemon — фреймворк асинхронных приложений</a>
-
-*English*:
+h1. Publications
 
 Coming soon.

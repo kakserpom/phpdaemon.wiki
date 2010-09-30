@@ -1,0 +1,9 @@
+h1. Публикации
+
+* "Хабрахабр":http://habrahabr.ru
+** "phpDaemon и runkit: новый уровень":http://habrahabr.ru/blogs/php/104811 (23 сентября 2010)
+** "WebSocket: будущее уже здесь!":http://habrahabr.ru/blogs/webdev/94921 (8 июня 2010)
+** "phpDaemon: хорошие новости":http://habrahabr.ru/blogs/php/91014 (24 мая 2010)
+** "phpDaemon: фреймворк асинхронных приложений":http://habrahabr.ru/blogs/php/79377 (11 января 2010)
+* Прочее
+** "True FastCGI для PHP: миграция и тесты":http://javascript.ru/blog/Ilya-Kantor/True-FastCGI-dlya-PHP-migraciya-testy (7 сентября 2010)
