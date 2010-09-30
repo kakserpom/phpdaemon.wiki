@@ -1,6 +1,6 @@
 h1. Default application configuration
 
-After you are done with [[installation]] and sample web-page is available, you may proceed.
+After you are done with [[installation|Installation (common)]] and sample web-page is available, you may proceed.
 
 Look at appResolver.php, it contains a standard Application Resolver which is responsible for initializing Application Instances.
 
