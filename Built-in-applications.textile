@@ -26,6 +26,7 @@ h3. Clients:
 * [[MySQLClient (application)]]
 * [[PostgreSQLClient (application)]]
 * [[RTEPClient (application)]]
+* [[AsteriskDriver (application)]]
 
 h3. Web:
 
