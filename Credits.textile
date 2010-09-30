@@ -1,8 +1,12 @@
-h3. Project leader
+h1. Credits
 
-* *Zorin Vasily*
+People contributed to this project.
 
-h3. Contributors
+h2. Project leader
+
+* *Vasily Zorin*
+
+h2. Contributors
 
 * *Alexey Solomin* 
 WIKI contributions.
