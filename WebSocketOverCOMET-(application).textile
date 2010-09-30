@@ -1,17 +1,18 @@
-h3. Description
+h1. WebSocket over Comet
 
-This web-application provides abstract transport layer for WebSocketServer using long-polling and COMET.
+This web-application provides abstract transport layer for WebSocketServer using long-polling and _COMET_.
 
-h3. Options
+h2. Options
 
 *Note:* always use prefix _mod-websocketovercomet_ before option name. Example: _mod-websocketovercomet-enable_.
 
 * *enable* (_0_)
  Enables application.
-* *ipc-path* (_/tmp/WsOverComet-%s.sock_)
-Path to IPC-socket.
 
-h3. Usage
+* *ipc-path* (_/tmp/WsOverComet-%s.sock_)
+ Path to IPC-socket.
+
+h2. Usage
 
 You should use HTTP/FastCGI transport to open access this application from the outside.
 

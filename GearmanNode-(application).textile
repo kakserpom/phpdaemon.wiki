@@ -1,25 +1,27 @@
-h3. Description
+h1. GearmanNode
 
-This application provides a client for [[Gearman|http://gearman.org/]].
+This application provides a client for "Gearman":http://gearman.org.
 
-h3. Requirements
+h2. Requirements
 
-It requires installed [[pecl/gearman|http://pecl.php.net/package/gearman]].
+It requires installed "pecl-gearman":http://pecl.php.net/package/gearman.
 
-h3. Options
+h2. Options
 
 *Note:* always use prefix _mod-gearmannode-_ before option name. Example: _mod-gearmannode-enable_.
 
 * *enable* (_0_)
  Enables application.
+
 * *servers* (_127.0.0.1)
  What servers to use. Values are delimited by comma.
  Allowed format: _1.2.3.4[:65535]_.
+
 * *port* (_4730_)
 Default port.
 
-h3. Usage
+h2. Usage
 
 In your application you should get the GearmanClient object through @Daemon::$appResolver->getInstanceByAppName('GearmanNode')->client@
 and  the GearmanWorker object through @Daemon::$appResolver->getInstanceByAppName('GearmanNode')->worker@.
-And use it as described at [[php.net/gearman|http://php.net/gearman]].
+And use it as described at "PHP Manual page for Gearman":http://php.net/gearman.

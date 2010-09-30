@@ -1,20 +1,22 @@
-h3. Description
+h1. Telnet Honeypot
 
 This application provides simple telnet server for phpDaemon.
 
-h3. Options
+h2. Options
 
 *Note:* always use prefix _mod-telnethoneypot-_ before option name. Example: _mod-telnethoneypot-listen_.
 
 * *enable* (_0_)
  Enables application.
+
 * *listen* (_tcp://0.0.0.0_)
  What to listen by server. Values are delimited by comma.
  Allowed formats: _tcp://1.2.3.4[:65535]_ or _unix:/path/to/file_
+
 * *listen-port* (_23_)
  What port to listen.
 
-h3. Usage
+h2. Usage
 
 ```console
 [root@gf-home-server phpdaemon.wiki]# telnet 127.0.0.1 23
@@ -23,9 +25,8 @@ Connected to 127.0.0.1.
 Escape character is '^]'.
 ping
 pong
-
 ```
 
-h4. Status
+h2. Status
 
 Stalled. Application needs a maintainer.

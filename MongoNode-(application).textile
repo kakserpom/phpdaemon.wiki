@@ -1,19 +1,19 @@
-h3. Description
+h1. MongoNode
 
-This application provides a replication node of [[MongoDB|http://mongodb.org/]]. It makes possible to setup arbitrary hooks on adding/changing/removing any objects.
+This application provides a replication node of "MongoDB":http://mongodb.org. It makes possible to setup arbitrary hooks on adding/changing/removing any objects.
 
-h3. Requirements
+h2. Requirements
 
-It requires installed [[pecl/mongo|http://pecl.php.net/package/mongo]] and phpdaemon/[[MongoCllient|MongoClient (application)]] turned on.
+It requires installed "pecl-mongo":http://pecl.php.net/package/mongo and phpdaemon/[[MongoClient|MongoClient (application)]] turned on.
 
-h3. Options
+h2. Options
 
 *Note:* always use prefix _mod-mongonode-_ before option name. Example: _mod-mongonode-enable_.
 
 * *enable* (_0_)
  Enables application.
 
-h3. Usage
+h2. Usage
 
 When MongoNode turned on, it receives new changes in database immedeately.
 
