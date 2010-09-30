@@ -5,28 +5,28 @@ h2. List of built-in applications
 
 h3. Servers:
 
-* [[FastCGI (application)]]
-* [[HTTP (application)]]
-* [[WebSocketServer (application)]]
-* [[FlashPolicy (application)]]
-* [[SocksServer (application)]]
-* [[MongoNode (application)]]
-* [[TelnetHoneypot (application)]]
-* [[LockServer (application)]]
-* [[DebugConsole (application)]]
-* [[RTEP (application)]]
-* [[MySQLProxy (application)]]
+* [[FastCGI|FastCGI (application)]]
+* [[HTTP|HTTP (application)]]
+* [[WebSocketServer|WebSocketServer (application)]]
+* [[FlashPolicy|FlashPolicy (application)]]
+* [[SocksServer|SocksServer (application)]]
+* [[MongoNode|MongoNode (application)]]
+* [[TelnetHoneypot|TelnetHoneypot (application)]]
+* [[LockServer|LockServer (application)]]
+* [[DebugConsole|DebugConsole (application)]]
+* [[RTEP|RTEP (application)]]
+* [[MySQLProxy|MySQLProxy (application)]]
 
 h3. Clients:
 
-* [[GearmanNode (application)]]
-* [[LockClient (application)]]
-* [[MemcacheClient (application)]]
-* [[MongoClient (application)]]
-* [[MySQLClient (application)]]
-* [[PostgreSQLClient (application)]]
-* [[RTEPClient (application)]]
-* [[AsteriskDriver (application)]]
+* [[GearmanNode|GearmanNode (application)]]
+* [[LockClient|LockClient (application)]]
+* [[MemcacheClient|MemcacheClient (application)]]
+* [[MongoClient|MongoClient (application)]]
+* [[MySQLClient|MySQLClient (application)]]
+* [[PostgreSQLClient|PostgreSQLClient (application)]]
+* [[RTEPClient|RTEPClient (application)]]
+* [[AsteriskDriver|AsteriskDriver (application)]]
 
 h3. Web:
 
