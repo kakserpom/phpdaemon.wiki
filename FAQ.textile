@@ -1,6 +1,6 @@
 h1. Frequently asked questions
 
-h3. How to execute a code with the given time delay? 
+h2. How to execute a code with the given time delay? 
 
 If you want to create an event that runs periodically, you should create a custom Request object and push it to the queue (pushRequest). We recommend you to save an object in property of the context (AppInstance/session...) for later manipulations (this property is myInterval in the following example).
 This is an example. At context of the init() method of your application:
@@ -14,15 +14,16 @@ Class Example_Interval defines behavior of the interval.
 ```php5
 class Example_Interval extends Request
 {
- public function run()
- {
-  Daemon::log(__CLASS__.' invoked at '.date('r')); /* displays debug message 
-                                                      as the demonstation */
-  $this->sleep(10); // asleep for a 10 seconds.
- }
+	public function run() {
+		// displays debug message as the demonstration
+		Daemon::log(__CLASS__.' invoked at '.date('r')); 
+
+		// and sleep for a 10 seconds
+		$this->sleep(10); 
+	}
 }
 ```
 
-h3. How to make SSL server?
+h2. How to make an SSL server?
 
 SSL isn't supported natively yet (according to libevent 2.0 is still beta), but you can use "Stunnel":http://www.stunnel.org/.
