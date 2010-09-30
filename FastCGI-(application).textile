@@ -1,44 +1,51 @@
-h3. Description
+h1. FastCGI
 
 This transport application provides FastCGI server for phpDaemon.
 
-h3. Options
+h2. Options
 
 *Note:* always use prefix _mod-fastcgi-_ before option name. Example: _mod-fastcgi-listen_.
 
 * *enable* (_0_)
  Enables application.
+
 * *listen* (_tcp://127.0.0.1,unix:/tmp/phpdaemon.fcgi.sock_)
  What to listen by server. Values are delimited by comma.
  Allowed formats: _tcp://1.2.3.4[:65535]_ or _unix:/path/to/file_
+
 * *listen-port* (_9000_)
  What port to listen.
+
 * *allowed-clients* (_127.0.0.1_)
  IP addresses (separated by comma) allowed to make requests. CIDR-masks are supported
+
 * *sendfile* (_0_)
  When turned on, response body is written into temporary file. The name of temporary file is passed to webserver with _X-Sendfile_ header. This behaviour is supported by lighttpd. FastCGI parameter _DONT_USE_SENDFILE_ deactives the option even if set to 1.
+
 * *sendfile-dir* (_/dev/shm_)
  Path to store temporary files.
+
 * *sendfile-prefix* (_fcgi-_)
  Temporary files prefix.
+
 * *sendfile-only-by-command* (_0_)
  If sendfile is 1, enable sendfile behaviour only by FastCGI parameter _USE_SENDFILE_.
+
 * *keep-alive* (_0s_)
 Idle timeout before closing keep-alive connection. WARNING: When setting value other than 0, be aware that nginx and some other web-servers DO NOT SUPPORT keep-alive connections with FastCGI backends.
 
-h3. Usage
+h2. Usage
 
 Affter configuring phpDaemon you also should use web-server which supports FastCGI. If you not made your choice yet, we recommend [[NGINX|http://wiki.nginx.org/Main]].
 
 Web-server may pass _APPNAME_ parameter to FastCGI server that determines Application name to handle the request. If this property isn't presented in request, FastCGI server shall try to determine application through _AppResolver_.
 
 Example of NGINX configuration:
+
 ```nginx
-location /Example/
-{
-    fastcgi_pass unix:/tmp/phpdaemon.fcgi.sock;
-    fastcgi_param APPNAME Example;
-    include fastcgi_params;
+location /Example/ {
+	fastcgi_pass unix:/tmp/phpdaemon.fcgi.sock;
+	fastcgi_param APPNAME Example;
+	include fastcgi_params;
 }
 ```
-
