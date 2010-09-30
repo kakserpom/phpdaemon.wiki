@@ -3,6 +3,7 @@
 Coming soon:
 
 * New config format
+* Script checks without runkit_lint
 * Fix network DoS.
 * Redis client.
 * Max. conn. in mysql/postgres/memcache
