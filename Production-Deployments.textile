@@ -1,1 +1,0 @@
-Go to "http://phpdaemon.net/production.html":http://phpdaemon.net/production.html

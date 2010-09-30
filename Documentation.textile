@@ -10,7 +10,7 @@ h3. Table of contents:
 * [[Configuration]]
 * [[Execution Control]]
 * [[Built-in applications]]
-* [[Production Deployments]]
+* "Production Deployments":http://phpdaemon.net/production.html
 * [[Publications]]
 * [[FAQ]]
 * [[Roadmap]]
