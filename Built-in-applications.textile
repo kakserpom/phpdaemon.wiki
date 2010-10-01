@@ -1,9 +1,10 @@
 [[Back to Table of contents|Documentation]]
 
-h2. List of built-in applications
+h1. List of built-in applications
 
+Application list in standard phpDaemon package.
 
-h3. Servers:
+h2. Servers:
 
 * [[FastCGI|FastCGI (application)]]
 * [[HTTP|HTTP (application)]]
@@ -17,7 +18,7 @@ h3. Servers:
 * [[RTEP|RTEP (application)]]
 * [[MySQLProxy|MySQLProxy (application)]]
 
-h3. Clients:
+h2. Clients:
 
 * [[GearmanNode|GearmanNode (application)]]
 * [[LockClient|LockClient (application)]]
@@ -28,7 +29,7 @@ h3. Clients:
 * [[RTEPClient|RTEPClient (application)]]
 * [[AsteriskDriver|AsteriskDriver (application)]]
 
-h3. Web:
+h2. Web:
 
 * [[CGI|CGI (application)]]
 * [[FileReader|FileReader (application)]]
