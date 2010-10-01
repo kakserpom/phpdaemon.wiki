@@ -1,3 +1,5 @@
+[[Back to Table of contents|Documentation]]
+
 h1. WebSocket over Comet
 
 This web-application provides abstract transport layer for WebSocketServer using long-polling and _COMET_.

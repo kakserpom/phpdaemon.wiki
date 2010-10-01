@@ -1,3 +1,5 @@
+[[Back to Table of contents|Documentation]]
+
 h1. HTTP
 
 This transport application provides HTTP server for phpDaemon. Incoming Websocket connections will be transferred to WebsocketServer application.

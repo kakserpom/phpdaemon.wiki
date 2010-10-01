@@ -1,3 +1,5 @@
+[[Back to Table of contents|Documentation]]
+
 h1. WebSocket Server
 
 This transport application provides WebSocket server for phpDaemon.

@@ -1,3 +1,5 @@
+[[Back to Table of contents|Documentation]]
+
 h3. Stop daemon
 
  * SYSCTL: SIGINT, SIGTERM, SIGQUIT 

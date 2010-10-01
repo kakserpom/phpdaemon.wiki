@@ -1,3 +1,5 @@
+[[Back to Table of contents|Documentation]]
+
 h1. GearmanNode
 
 This application provides a client for "Gearman":http://gearman.org.

@@ -1,3 +1,5 @@
+[[Back to Table of contents|Documentation]]
+
 h1. MongoNode
 
 This application provides a replication node of "MongoDB":http://mongodb.org. It makes possible to setup arbitrary hooks on adding/changing/removing any objects.

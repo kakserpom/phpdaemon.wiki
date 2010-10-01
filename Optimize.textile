@@ -1,20 +1,22 @@
+[[Back to Table of contents|Documentation]]
+
 h1. phpDaemon high load issues
 
-h3. phpDaemon: 
+h2. phpDaemon: 
 
- * increase number of workers: 
-  * `minworkers`
-  * `minspareworkers`
-  * `maxspareworkers`
-  * `maxworkers`
- * increase `maxrequests`
+* increase number of workers: 
+** `minworkers`
+** `minspareworkers`
+** `maxspareworkers`
+** `maxworkers`
+* increase `maxrequests`
 
-h3. Linux:
+h2. Linux:
 
- * increase system wide file limit 
+* increase system wide file limit 
 
-h3. nginx: 
+h2. nginx: 
 
- * increase number of workers 
- * increase `worker_rlimit_nofile`
- * increase `worker_connections`
+* increase number of workers 
+* increase `worker_rlimit_nofile`
+* increase `worker_connections`

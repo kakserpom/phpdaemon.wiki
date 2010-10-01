@@ -1,3 +1,5 @@
+[[Back to Table of contents|Documentation]]
+
 h1. Debug Console
 
 This application provides interactive debug console for phpDaemon.

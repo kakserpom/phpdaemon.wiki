@@ -1,3 +1,5 @@
+[[Back to Table of contents|Documentation]]
+
 h1. Socks Server
 
 This transport application provides Socks server for phpDaemon.

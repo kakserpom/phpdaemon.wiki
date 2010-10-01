@@ -1,3 +1,5 @@
+[[Back to Table of contents|Documentation]]
+
 h1. MySQL Client
 
 This application provides a client for most popular RDBMS called "MySQL":http://mysql.com.
