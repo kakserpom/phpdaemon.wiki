@@ -19,7 +19,7 @@ h2. Options
 
 h2. Usage
 
-Your user application should get reference to instance of WebSocketServer and call addRoute() to add your route callbacks. Route's callback should return new instance of your class that inherits from WebSocketRoute and.defines the onFrame method. Inside of onFrame method you can access $this->client->sendFrame() to send frames to client.
+Your user application should get reference to instance of _WebSocketServer_ and call _addRoute()_ to add your route callbacks. Route's callback should return new instance of your class that inherits from _WebSocketRoute_ and defines the _onFrame_ method. Inside of _onFrame_ method you can access _$this->client->sendFrame()_ to send frames to client.
 
 h2. Examples
 
