@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. Installation
 
 Installation steps independent of *nix distribution.
@@ -48,3 +46,7 @@ bc. pecl install proctitle
 Don't forget to make sure that lines like  "extension=proctitle.so" is added to your php.ini.
 
 That's it.
+
+---
+
+[[Back to Table of contents|Documentation]]
