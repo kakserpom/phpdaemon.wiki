@@ -1,7 +1,5 @@
-Documentation currently available in the following languages:
+[[English|Documentation]], [[Русский|Документация]]
 
-[[In English|Documentation]]
-
-[[По-русски|Документация]]
+---
 
 If you want to contribute new translation, please drop us a line.
