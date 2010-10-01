@@ -1,5 +1,7 @@
-[[Back to Table of contents|Documentation]]
-
 h1. Publications
 
 Coming soon.
+
+---
+
+[[Back to Table of contents|Documentation]]

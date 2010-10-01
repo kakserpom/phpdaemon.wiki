@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. FastCGI
 
 This transport application provides FastCGI server for phpDaemon.
@@ -51,3 +49,7 @@ location /Example/ {
 	include fastcgi_params;
 }
 ```
+
+---
+
+[[Back to Table of contents|Documentation]]

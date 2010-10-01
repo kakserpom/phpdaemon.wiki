@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. Telnet Honeypot
 
 This application provides simple telnet server for phpDaemon.
@@ -32,3 +30,7 @@ pong
 h2. Status
 
 Stalled. Application needs a maintainer.
+
+---
+
+[[Back to Table of contents|Documentation]]

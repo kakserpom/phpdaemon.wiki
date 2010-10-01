@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. MongoNode
 
 This application provides a replication node of "MongoDB":http://mongodb.org. It makes possible to setup arbitrary hooks on adding/changing/removing any objects.
@@ -24,3 +22,7 @@ By default:
 If object has property "_key" it's serialized value is going to Memcache's key named as defined in value of _key. When object is removed from MongoDB, it is removed from Memcache.
 
 If object has property "_ev" it's value is going to RTEP event named as defined in value of _ev.
+
+---
+
+[[Back to Table of contents|Documentation]]

@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. List of built-in applications
 
 Application list in standard phpDaemon package.
@@ -36,3 +34,7 @@ h2. Web:
 * [[InteractivePHP|InteractivePHP (application)]]
 * [[ServerStatus|ServerStatus (application)]]
 * [[WebSocketOverCOMET|WebSocketOverCOMET (application)]]
+
+---
+
+[[Back to Table of contents|Documentation]]

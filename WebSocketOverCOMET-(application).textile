@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. WebSocket over Comet
 
 This web-application provides abstract transport layer for WebSocketServer using long-polling and _COMET_.
@@ -21,3 +19,7 @@ You should use HTTP/FastCGI transport to open access this application from the o
 *Note:* you SHOULD turn off proxy buffering if you want to use proxying web-server. In case of nginx, use @proxy_buffering off;@.
 
 Then, you should use javascript connector named [[WebSocketConnection]].
+
+---
+
+[[Back to Table of contents|Documentation]]

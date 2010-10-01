@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. WebSocket Server
 
 This transport application provides WebSocket server for phpDaemon.
@@ -26,3 +24,7 @@ Your user application should get reference to instance of WebSocketServer and ca
 h2. Examples
 
 Look at [[Example of usage|http://github.com/kakserpom/phpdaemon/blob/master/app-examples/ExampleWebSocket.php]].
+
+---
+
+[[Back to Table of contents|Documentation]]

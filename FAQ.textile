@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. Frequently asked questions
 
 Here we are trying to collect user frequently asked questions. If you have one - please contact us.
@@ -31,3 +29,7 @@ class Example_Interval extends Request
 h2. How to make an SSL server?
 
 SSL isn't supported natively yet (according to libevent 2.0 is still beta), but you can use "Stunnel":http://www.stunnel.org/.
+
+---
+
+[[Back to Table of contents|Documentation]]

@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. phpDaemon high load issues
 
 h2. phpDaemon: 
@@ -19,4 +17,8 @@ h2. nginx:
 
 * increase number of workers 
 * increase `worker_rlimit_nofile`
-* increase `worker_connections`
+* increase `worker_connections
+
+---
+
+[[Back to Table of contents|Documentation]]

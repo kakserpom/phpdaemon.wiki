@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. Installation on Gentoo Linux
 
 You can install PHPDaemon easy with special "layman overlay":http://github.com/silentroach/layman-phpdaemon.
@@ -30,3 +28,7 @@ Final step is simply run
 ```console
 emerge phpdaemon
 ```
+
+---
+
+[[Back to Table of contents|Documentation]]

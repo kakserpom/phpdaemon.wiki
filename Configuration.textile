@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. Default application configuration
 
 After you are done with [[installation|Installation (common)]] and sample web-page is available, you may proceed.
@@ -141,3 +139,6 @@ h3. Logging-related:
 * *log-fastcgi-records*
  DEBUG: Enable logging of FastCGI requests.
 
+---
+
+[[Back to Table of contents|Documentation]]

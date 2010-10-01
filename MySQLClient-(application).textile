@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. MySQL Client
 
 This application provides a client for most popular RDBMS called "MySQL":http://mysql.com.
@@ -73,3 +71,7 @@ When callback-function called, @$sql->context@ holds your object if you set it b
 h2. Examples
 
 [[ExampleWithMySQL.php|http://github.com/kakserpom/phpdaemon/blob/master/app-examples/ExampleWithMySQL.php]]
+
+---
+
+[[Back to Table of contents|Documentation]]

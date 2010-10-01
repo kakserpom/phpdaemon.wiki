@@ -1,5 +1,3 @@
-[[Back to Table of contents|Documentation]]
-
 h1. FlashPolicy
 
 This simple application provides Flashpolicy server for phpDaemon.
@@ -24,3 +22,7 @@ h2. Options
 h2. Usage
 
 This application should be enabled if you want to establish connections with server from Flash applications.
+
+---
+
+[[Back to Table of contents|Documentation]]
