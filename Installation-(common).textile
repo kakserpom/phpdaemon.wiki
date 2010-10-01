@@ -1,4 +1,10 @@
-h3. Step 1. Download.
+[[Back to Table of contents|Documentation]]
+
+h1. Installation
+
+Installation steps independent of *nix distribution.
+
+h2. Step 1: Download.
 
 Unpack the archive to destination folder or grub repository: 
 
@@ -14,7 +20,7 @@ git clone git://github.com/kakserpom/phpdaemon.git $path
 
 Note that $path must be replaced with path you like to install phpDaemon. 
 
-h3. Step 2. Install.
+h2. Step 2: Install.
 
 ```console
 chmod +x $path/bin/phpdaemon

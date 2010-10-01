@@ -1,3 +1,7 @@
+[[Back to Table of contents|Documentation]]
+
+h1. Installation on Gentoo Linux
+
 You can install PHPDaemon easy with special "layman overlay":http://github.com/silentroach/layman-phpdaemon.
 
 To add this overlay you need to add this url to your overlays section of layman.cfg:
