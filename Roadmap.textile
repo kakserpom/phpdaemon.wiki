@@ -3,7 +3,7 @@ h1. Roadmap
 *Sorted by descending priority:*
 
 Coming soon:
-
+* Overloading of headers_sent, headers_list, setcookie.
 * Worker core improvements (libevent signaks, queue EV_TIMEOUT)
 * Namespaces?
 * Fix network DoS.
