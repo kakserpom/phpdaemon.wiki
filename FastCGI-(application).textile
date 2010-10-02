@@ -31,7 +31,6 @@ h2. Options
 
 * *auto-read-body-file* (_1_)
  Automatically detects FastCGI parameter _REQUEST_BODY_FILE_, request body will be read from file created by web-server.
- Enabled by default
 
 * *sendfile* (_0_)
  When turned on, response body is written into temporary file. The name of temporary file is passed to webserver with _X-Sendfile_ header. This behaviour is supported by lighttpd. FastCGI parameter _DONT_USE_SENDFILE_ deactives the option even if set to 1.
