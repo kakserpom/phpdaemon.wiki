@@ -108,7 +108,7 @@ h3. Worker-related
 h3. Logging-related:
 
 * *log-storage*
- Path to log file. Metatag DATE is supported: %%DATE=d.m.Y%%
+ Path to log file.
  Default value is _/var/log/phpdaemon.log_
 
 * *logging*
