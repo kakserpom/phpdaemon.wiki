@@ -79,10 +79,6 @@ h3. Master-related
 
 h3. Requests
 
-* *chunk-size*
- Maximum size of response chunk passed to webserver. Pay attention to it if webserver has a small buffer size.
- Default is _8k_
-
 * *max-concurrent-requests-per-worker*
  Number of concurent requests that can be handled by a single worker. 
  *WARNING*: If set to more than 1, it may increase number of responses server, but failed worker (on syntax error or similar) may lead to more than 1 failed request at once.
