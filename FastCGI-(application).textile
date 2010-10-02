@@ -26,7 +26,7 @@ h2. Options
  Idle timeout before closing keep-alive connection. 
  *WARNING*: When setting value other than 0, be aware that nginx and some other web-servers *DO NOT SUPPORT* keep-alive connections with FastCGI backends.
 
-* *auto-read-body-file*
+* *auto-read-body-file* (_1_)
  Automatically detects FastCGI parameter _REQUEST_BODY_FILE_, request body will be read from file created by web-server.
  Enabled by default
 
