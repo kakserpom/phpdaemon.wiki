@@ -57,7 +57,7 @@ h3. Рабочие процессы
 h3. Логирование:
 
 || *Опция* || *Тип* || *По-умолчанию* || *Описание* ||
-|| log-storage || строка || /var/log/phpdaemon.log || Путь к лог-файлу. Поддерживается мета-тег DATE: %%DATE=d.m.Y%% ||
+|| log-storage || строка || /var/log/phpdaemon.log || Путь к лог-файлу. ||
 || logging || число || 1 || Уровень логирования. ||
 || log-signals || boolean || 0 || DEBUG: Включает логирование SYSCTL сигналов.||
 || log-errors || boolean || 1 || Включает логирование локальных ошибок таких как  Undefined route in WebSocketServer, и т.д.. ||
