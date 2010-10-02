@@ -19,6 +19,17 @@ h2. Options
 * *allowed-clients* (_127.0.0.1_)
  IP addresses (separated by comma) allowed to make requests. CIDR-masks are supported
 
+* *expose* (_1_)
+ Enable X-Powered-By header with phpDaemon version
+
+* *keep-alive*
+ Idle timeout before closing keep-alive connection. 
+ *WARNING*: When setting value other than 0, be aware that nginx and some other web-servers *DO NOT SUPPORT* keep-alive connections with FastCGI backends.
+
+* *auto-read-body-file*
+ Automatically detects FastCGI parameter _REQUEST_BODY_FILE_, request body will be read from file created by web-server.
+ Enabled by default
+
 * *sendfile* (_0_)
  When turned on, response body is written into temporary file. The name of temporary file is passed to webserver with _X-Sendfile_ header. This behaviour is supported by lighttpd. FastCGI parameter _DONT_USE_SENDFILE_ deactives the option even if set to 1.
 
