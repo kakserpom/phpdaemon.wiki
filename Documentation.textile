@@ -40,6 +40,7 @@ h2. Table of contents:
 *** [[ServerStatus|ServerStatus (application)]]
 *** [[WebSocketOverCOMET|WebSocketOverCOMET (application)]]
 * "Production Deployments":http://phpdaemon.net/production.html
+* [[Projects]]
 * [[Publications]]
 * [[FAQ]]
 * [[Roadmap]]
