@@ -19,6 +19,9 @@ h2. Options
 * *allowed-clients* (_127.0.0.1_)
  IP addresses (separated by comma) allowed to make requests. CIDR-masks are supported.
 
+* *chunk-size* (_8k_)
+ Maximum size of response chunk.
+
 * *expose* (_1_)
  Enable X-Powered-By header with phpDaemon version
 
