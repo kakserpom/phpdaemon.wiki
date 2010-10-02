@@ -4,8 +4,6 @@ This application provides simple telnet server for phpDaemon.
 
 h2. Options
 
-*Note:* always use prefix _mod-telnethoneypot-_ before option name. Example: _mod-telnethoneypot-listen_.
-
 * *enable* (_0_)
  Enables application.
 

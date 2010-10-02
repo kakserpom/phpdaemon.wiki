@@ -4,8 +4,6 @@ This transport application provides FastCGI server for phpDaemon.
 
 h2. Options
 
-*Note:* always use prefix _mod-fastcgi-_ before option name. Example: _mod-fastcgi-listen_.
-
 * *enable* (_0_)
  Enables application.
 

@@ -4,8 +4,6 @@ This application provides interactive debug console for phpDaemon.
 
 h2. Options
 
-*Note:* always use prefix _mod-debugconsole-_ before option name. Example: _mod-debugconsole-listen_.
-
 * *enable* (_0_)
  Enables application.
 

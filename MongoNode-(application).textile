@@ -8,8 +8,6 @@ It requires installed "pecl-mongo":http://pecl.php.net/package/mongo and phpdaem
 
 h2. Options
 
-*Note:* always use prefix _mod-mongonode-_ before option name. Example: _mod-mongonode-enable_.
-
 * *enable* (_0_)
  Enables application.
 

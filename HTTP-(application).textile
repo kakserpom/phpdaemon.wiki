@@ -4,8 +4,6 @@ This transport application provides HTTP server for phpDaemon. Incoming Websocke
 
 h2. Options
 
-*Note:* always use prefix _mod-http-_ before option name. Example: _mod-http-listen_.
-
 * *enable* (_0_)
  Enables application.
 

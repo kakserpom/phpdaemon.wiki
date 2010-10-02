@@ -4,8 +4,6 @@ This transport application provides Socks server for phpDaemon.
 
 h2. Options
 
-*Note:* always use prefix _mod-socksserver-_ before option name. Example: _mod-socksserver-listen_.
-
 * *enable* (_0_)
  Enables application.
 

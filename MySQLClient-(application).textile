@@ -8,8 +8,6 @@ It doesn't require anything.
 
 h2. Options
 
-*Note:* always use prefix _mod-mysqlclient-_ before option name. Example: _mod-mysqlclient-enable_.
-
 * *enable* (_0_)
  Enables application.
 

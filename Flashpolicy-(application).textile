@@ -4,8 +4,6 @@ This simple application provides Flashpolicy server for phpDaemon.
 
 h2. Options
 
-*Note:* always use prefix _mod-flashpolicy-_ before option name. Example: _mod-flashpolicy-listen_.
-
 * *enable* (_0_)
  Enables application.
 
