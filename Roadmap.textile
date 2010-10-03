@@ -3,9 +3,8 @@ h1. Roadmap
 *Sorted by descending priority:*
 
 Coming soon:
-* Overloading of headers_sent, headers_list, setcookie.
 * Worker core improvements (libevent signals, queue EV_TIMEOUT)
-* Namespaces
+* Namespaces?
 * Fix network DoS.
 * Redis client.
 * Max. conn. in mysql/postgres/memcache
