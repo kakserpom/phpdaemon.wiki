@@ -16,7 +16,7 @@
 ```php
 $this->pbxDriver = Daemon::$appResolver->getInstanceByAppName('AsteriskDriver');
 ```
-h4. Соединение
+#### Соединение
 Далее получаете объект AsteriskDriverSession посредством:
 ```php
 $session = $this->pbxDriver->getConnection();
@@ -40,6 +40,6 @@ $session->onFinish(function($session) {
 Предположим у вас несколько серверов Asterisk с которых вы хотите получать события(events) и на которые вы хотите отправлять команды(actions).
 Так же вы хотите отслеживать падение соединения(connection failed), и осуществлять реконнект:
 
-h4 Отправка комманд и получение ответа
+#### Отправка комманд и получение ответа
 
-h4 Получение событий
+#### Получение событий
