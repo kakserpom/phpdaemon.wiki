@@ -51,11 +51,17 @@ action($action, $callback, array $params = null, array $assertion = null);
 ```
 В любом случае для каждой команды вы определяете функцию обратного вызова, в которую будет передан объект сессии соединения и ассоциативный массив пар заголовок-значение ответа. 
 ```php
-$session->getSipPeers(function($session, packet) {
-    // do something
+$session->getSipPeers(function($session, $packet) {
+    // $session->addr содержит адрес соединения
+    // $packet - это массив пар заголовок-значение ответа
+    // что-нибудь делаем
 })
 // or
 $session->getConfig('chan_dahdi.conf', array($this, 'doSomething'));
+// or
+$session->action('Ping', function($session, $packet) {
+
+});
 ```
 #### Получение событий сервера
 Функция обратного вызова при наступлении события в данном соединении определяется один раз и передается методу onEvent()
