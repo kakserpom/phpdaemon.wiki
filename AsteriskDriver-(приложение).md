@@ -33,7 +33,7 @@ $session->onConnected(function($session, $status) {
 При разрыве: 
 ```php
 $session->onFinish(function($session) {
-
+    // reconnect interval maybe
 });
 ```
 Предположим у вас несколько серверов Asterisk с которых вы хотите получать события(events) и на которые вы хотите отправлять команды(actions).
