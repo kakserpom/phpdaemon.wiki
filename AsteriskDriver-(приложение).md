@@ -53,6 +53,7 @@ action($action, $callback, array $params = null, array $assertion = null);
 ```php
 $session->getSipPeers(function($session, $packet) {
     // $session->addr содержит адрес соединения
+    // $session->context содержит контекст вызова (если был установлен)
     // $packet - это массив пар заголовок-значение ответа
     // что-нибудь делаем
 })
@@ -60,8 +61,15 @@ $session->getSipPeers(function($session, $packet) {
 $session->getConfig('chan_dahdi.conf', array($this, 'doSomething'));
 // or
 $session->action('Ping', function($session, $packet) {
-
+    // что-нибудь делаем
 });
 ```
 #### Получение событий сервера
-Функция обратного вызова при наступлении события в данном соединении определяется один раз и передается методу onEvent()
+Функция обратного вызова при наступлении события в данном соединении определяется один раз и передается методу onEvent();
+```php
+$session->onEvent(array($this, 'onPbxEvent'));
+// ... 
+public function onPbxEvent($session, $event) {
+      $dispatcher = new Foo_PbxEventDispatcher($this, $session, $event);
+}
+```
