@@ -29,7 +29,7 @@ $session->context = $this;
 $session->onConnected(function($session, $status) {
     // your connection-dependent code
 });
-``` 
+```
 При разрыве: 
 ```php
 $session->onFinish(function() {
