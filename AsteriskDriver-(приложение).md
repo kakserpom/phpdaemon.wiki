@@ -66,7 +66,9 @@ $session->getSipPeers(function($session, $packet) {
 $session->getConfig('chan_dahdi.conf', array($this, 'doSomething'));
 // or
 $session->action('Ping', function($session, $packet) {
-    // что-нибудь делаем
+    if($packet['response'] == 'success' && $packet['ping'] == 'pong') {
+        
+    }    
 });
 // or
 // $channel содержит канал из события
