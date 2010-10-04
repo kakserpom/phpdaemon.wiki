@@ -3,7 +3,7 @@ h1. Roadmap
 *Sorted by descending priority:*
 
 Coming soon:
-* Worker core improvements (libevent signals, queue EV_TIMEOUT)
+* Worker core improvements (deprecate runQueue in favor to EV_TIMEOUT)
 * Namespaces?
 * Fix network DoS.
 * Redis client.
