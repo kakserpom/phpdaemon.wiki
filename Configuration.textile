@@ -103,7 +103,7 @@ h3. Worker-related
  Groupname for workers. Set it to secure groupname, *DO NOT USE root*.
 
 * *auto-gc*
- Enable garbage collector after each auto-gc number of requests.
+ Enable garbage collector with auto-gc after each number of requests.
 
 h3. Logging-related:
 
