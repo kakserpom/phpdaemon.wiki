@@ -3,7 +3,8 @@ h1. Roadmap
 *Sorted by descending priority:*
 
 Coming soon:
-* Worker core improvements (deprecate runQueue in favor to EV_TIMEOUT)
+* includes in config.
+
 * Namespaces?
 * Fix network DoS.
 * Redis client.
