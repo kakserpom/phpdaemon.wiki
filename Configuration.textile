@@ -16,9 +16,17 @@ h2. Command-line options
 
 You can set these options using phpdaemon.conf.php and override it using command-line like this: --max-workers=1 .
 
-h2. Config file options
+h2. Config file 
 
-h3. Worker graceful restarting
+You can create a config file from example (conf/phpd.conf.example).
+
+It has a structure, similar with nginx config file. Core options stored plain and application options are splitted into sections.
+
+*NOTE*: Config file can be generated dynamically if it has a hashbang and execution permission.
+
+h3. Config file core options
+
+h4. Worker graceful restarting
 
 * *max-requests*
  Maximum number of requests the worker to serve before restart. 0 - infinite.
@@ -30,7 +38,7 @@ h3. Worker graceful restarting
 * *max-idle*
  Worker will restart when idle for more than max-idle value.
 
-h3. Main paths
+h4. Main paths
 
 * *pid-file*
  Path to pid-file. Make sure write access is available.
@@ -47,7 +55,7 @@ h3. Main paths
  Path to IPC file. Write access required.
  Default path is _/var/run/phpdaemon-wstate.ipc_
 
-h3. Master-related
+h4. Master-related
 
 * *mpm-delay*
  Time period for calling Multi-Process Manager. MPM is responsible for spawning/shutting down workers according to min-spare-workers/max-spare-workers options.
@@ -77,7 +85,7 @@ h3. Master-related
  Priority of master process.
  Default is _100_
 
-h3. Requests
+h4. Requests
 
 * *max-concurrent-requests-per-worker*
  Number of concurent requests that can be handled by a single worker. 
@@ -88,7 +96,7 @@ h3. Requests
  Enable default ob_ filter.
  Enabled by default
 
-h3. Worker-related
+h4. Worker-related
 
 * *chroot*
  Change root for worker.
@@ -105,7 +113,7 @@ h3. Worker-related
 * *auto-gc*
  Enable garbage collector with auto-gc after each number of requests.
 
-h3. Logging-related:
+h4. Logging-related:
 
 * *log-storage*
  Path to log file.
