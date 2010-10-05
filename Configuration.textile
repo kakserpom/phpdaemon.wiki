@@ -133,7 +133,7 @@ h3. Logging-related:
  
 h2. Application-related config options
 
-You can find application-related config options on [[application page|Built-in-applications]].
+You can find application-related config options on [[application pages|Built-in-applications]].
 
 ---
 
