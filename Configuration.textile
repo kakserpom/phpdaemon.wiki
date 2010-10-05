@@ -24,9 +24,9 @@ It has a structure, similar with nginx config file. Core options stored plain an
 
 *NOTE*: Config file can be generated dynamically if it has a hashbang and execution permission.
 
-h3. Config file core options
+h2. Config file core options
 
-h4. Worker graceful restarting
+h3. Worker graceful restarting
 
 * *max-requests*
  Maximum number of requests the worker to serve before restart. 0 - infinite.
@@ -38,7 +38,7 @@ h4. Worker graceful restarting
 * *max-idle*
  Worker will restart when idle for more than max-idle value.
 
-h4. Main paths
+h3. Main paths
 
 * *pid-file*
  Path to pid-file. Make sure write access is available.
@@ -55,7 +55,7 @@ h4. Main paths
  Path to IPC file. Write access required.
  Default path is _/var/run/phpdaemon-wstate.ipc_
 
-h4. Master-related
+h3. Master-related
 
 * *mpm-delay*
  Time period for calling Multi-Process Manager. MPM is responsible for spawning/shutting down workers according to min-spare-workers/max-spare-workers options.
@@ -85,7 +85,7 @@ h4. Master-related
  Priority of master process.
  Default is _100_
 
-h4. Requests
+h3. Requests
 
 * *max-concurrent-requests-per-worker*
  Number of concurent requests that can be handled by a single worker. 
@@ -96,7 +96,7 @@ h4. Requests
  Enable default ob_ filter.
  Enabled by default
 
-h4. Worker-related
+h3. Worker-related
 
 * *chroot*
  Change root for worker.
@@ -113,7 +113,7 @@ h4. Worker-related
 * *auto-gc*
  Enable garbage collector with auto-gc after each number of requests.
 
-h4. Logging-related:
+h3. Logging-related:
 
 * *log-storage*
  Path to log file.
@@ -130,6 +130,10 @@ h4. Logging-related:
 
 * *log-fastcgi-records*
  DEBUG: Enable logging of FastCGI requests.
+ 
+h2. Application-related config options
+
+You can find application-related config options on [[application page|Built-in-applications]].
 
 ---
 
