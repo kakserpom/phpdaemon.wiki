@@ -10,7 +10,7 @@ In first place, you have to make yourapplication.php a default application. You 
 
  * either edit defaultApp property in appResolver.php
  * or make webserver pass APPNAME parameter set to yourapplication:
-  *for nginx set fastcgi_param APPNAME "yourapplication"; option (see also http://wiki.nginx.org/NginxHttpFcgiModule)
+ * for nginx set fastcgi_param APPNAME "yourapplication"; option (see also http://wiki.nginx.org/NginxHttpFcgiModule)
 
 h2. Command-line options
 
@@ -28,9 +28,8 @@ h2. Config file core options
 
 h3. Worker graceful restarting
 
-* *max-requests*
+* *max-requests* _(1k)_
  Maximum number of requests the worker to serve before restart. 0 - infinite.
- Default is 1000 requests
 
 * *max-memory-usage*
  Permitted maximum amount of allocated memory. Worker will restart if application consumed more memory by the end of request.
@@ -40,51 +39,41 @@ h3. Worker graceful restarting
 
 h3. Main paths
 
-* *pid-file*
+* *pid-file* _(/var/run/phpdaemon.pid)_
  Path to pid-file. Make sure write access is available.
- Default path is _/var/run/phpdaemon.pid_
 
-* *config-file*
+* *config-file* _(dir_of_phpdaemon/conf/phpdaemon.conf.php)_
  Path to configuration file.
- Default path is _dir_of_phpdaemon/conf/phpdaemon.conf.php_
 
 * *path*
  Path to [[Application Resolver]].
 
-* *ipc-wstate*
+* *ipc-wstate* _(/var/run/phpdaemon-wstate.ipc)_
  Path to IPC file. Write access required.
- Default path is _/var/run/phpdaemon-wstate.ipc_
 
 h3. Master-related
 
-* *mpm-delay*
+* *mpm-delay* _(1s)_
  Time period for calling Multi-Process Manager. MPM is responsible for spawning/shutting down workers according to min-spare-workers/max-spare-workers options.
- Default value is _1s_
 
-* *start-workers*
+* *start-workers* _(20)_
  Number of workers to be created on startup.
- Default is _20_
-
-* *min-workers*
+ 
+* *min-workers* _(20)_
  Minimum number of workers.
- Default is _20_
-
-* *max-workers*
+ 
+* *max-workers* _(80)_
  Maximum number of workers.
- Default is _80_
-
-* *min-spare-workers*
+ 
+* *min-spare-workers* _(20)_
  Minimum number of spare workers: phpDaemon will spawn extra workers when amount of web-server requests increases, to keep enough spare workers at the specifed level. Top-limited by max-workers.
- Default is _20_
-
-* *max-spare-workers*
+ 
+* *max-spare-workers* _(20)_
  Maximum number of spare workers: phpDaemon will shutdown extra workers when amount of requests reduces, but will keep number of spare workers equal to the specified level.
- Default is _20_
-
-* *master-priorty*
+ 
+* *master-priorty* _(100)_
  Priority of master process.
- Default is _100_
-
+ 
 h3. Requests
 
 * *max-concurrent-requests-per-worker*
@@ -92,9 +81,8 @@ h3. Requests
  *WARNING*: If set to more than 1, it may increase number of responses server, but failed worker (on syntax error or similar) may lead to more than 1 failed request at once.
  Default is _1000_
 
-* *ob-filter-auto*
+* *ob-filter-auto* _(1)_
  Enable default ob_ filter.
- Enabled by default
 
 h3. Worker-related
 
@@ -115,10 +103,9 @@ h3. Worker-related
 
 h3. Logging-related:
 
-* *log-storage*
+* *log-storage* _(/var/log/phpdaemon.log)_
  Path to log file.
- Default value is _/var/log/phpdaemon.log_
-
+ 
 * *logging*
  Log level.
 
