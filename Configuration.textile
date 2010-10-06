@@ -76,10 +76,9 @@ h3. Master-related
  
 h3. Requests
 
-* *max-concurrent-requests-per-worker*
+* *max-concurrent-requests-per-worker* _(1k)_
  Number of concurent requests that can be handled by a single worker. 
  *WARNING*: If set to more than 1, it may increase number of responses server, but failed worker (on syntax error or similar) may lead to more than 1 failed request at once.
- Default is _1000_
 
 * *ob-filter-auto* _(1)_
  Enable default ob_ filter.
