@@ -4,8 +4,7 @@ h1. Roadmap
 
 Coming soon:
 * includes in config.
-
-* Namespaces?
+* Namespaces
 * Fix network DoS.
 * Redis client.
 * Max. conn. in mysql/postgres/memcache
