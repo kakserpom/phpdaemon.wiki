@@ -3,7 +3,9 @@ h1. Roadmap
 *Sorted by descending priority:*
 
 Coming soon:
-* includes in config.
+* Includes in configf file.
+* Named instances in config file.
+
 * Namespaces
 * Fix network DoS.
 * Redis client.
