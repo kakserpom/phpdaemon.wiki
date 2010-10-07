@@ -96,6 +96,7 @@ $session->onEvent(array($this, 'onPbxEvent'));
 // db.events.ensureIndex({"event": 1, "addr": 1}, {unique: true});
 public function onPbxEvent($session, $event) {
 	if(method_exists('Controller_PbxEventDispatcher', "{$event['event']}Handler")) {
+		$handler = "{$event['event']}Handler";
 		if(isset($event['uniqueid']) || isset($event['uniqueid1'])) {
 			$appInstance = $this;
 			$this->db->events->insert(
@@ -106,13 +107,14 @@ public function onPbxEvent($session, $event) {
 				),
 				function($result) use ($appInstance, $session, $event) {
 					if($result['err'] === null) {
-						Controller_PbxEventDispatcher::process($appInstance, $session, $event);
+						$handler = "{$event['event']}Handler";
+						Controller_PbxEventDispatcher::$handler($appInstance, $session, $event);
 					}
 				}
 			);
 		}
 		else {
-			Controller_PbxEventDispatcher::process($this, $session, $event);
+			Controller_PbxEventDispatcher::$handler($appInstance, $session, $event);
 		}
 	}
 }
