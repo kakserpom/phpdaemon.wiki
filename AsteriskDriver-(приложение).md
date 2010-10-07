@@ -114,7 +114,7 @@ public function onPbxEvent($session, $event) {
 			);
 		}
 		else {
-			Controller_PbxEventDispatcher::$handler($appInstance, $session, $event);
+			Controller_PbxEventDispatcher::$handler($this, $session, $event);
 		}
 	}
 }
