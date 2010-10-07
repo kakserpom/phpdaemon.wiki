@@ -88,8 +88,33 @@ $session->redirect(array(
 Функция обратного вызова при наступлении события в данном соединении определяется один раз и передается методу onEvent():
 ```php
 $session->onEvent(array($this, 'onPbxEvent'));
-// ... 
+```
+Когда запущено несколько воркеров, чтобы не получилось, что события **канала**(характеризуются наличием уникального идентификатора события) кратны количеству воркеров можно воспользоваться таблицей блокировки. Вот пример, когда в качестве таблицы блокировки используется mongo коллекция, которая позволяет ставить уникальный индекс на документ:
+```php
+<?php
+$session->onEvent(array($this, 'onPbxEvent'));
+// db.events.ensureIndex({"event": 1, "addr": 1}, {unique: true});
 public function onPbxEvent($session, $event) {
-      $dispatcher = new Foo_PbxEventDispatcher($this, $session, $event);
+	if(method_exists('Controller_PbxEventDispatcher', "{$event['event']}Handler")) {
+		if(isset($event['uniqueid']) || isset($event['uniqueid1'])) {
+			$appInstance = $this;
+			$this->db->events->insert(
+				array(
+						'ts' => microtime(true),
+						'event' => $event,
+						'addr' => $session->addr
+				),
+				function($result) use ($appInstance, $session, $event) {
+					if($result['err'] === null) {
+						Controller_PbxEventDispatcher::process($appInstance, $session, $event);
+					}
+				}
+			);
+		}
+		else {
+			Controller_PbxEventDispatcher::process($this, $session, $event);
+		}
+	}
 }
+?>
 ```
