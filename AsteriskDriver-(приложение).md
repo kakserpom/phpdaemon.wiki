@@ -52,9 +52,7 @@ $session->onFinish(function($session) {
 });
 ?>
 ```
-Предположим у вас несколько серверов Asterisk с которых вы хотите получать события(events) и на которые вы хотите отправлять команды(actions).
-Так же вы хотите отслеживать падение соединения(connection failed), и осуществлять реконнект:
-_текст будет позже_
+Предположим у вас несколько серверов Asterisk с которых вы хотите получать события(events) и на которые вы хотите отправлять команды(actions). Так же вы хотите отслеживать падение соединения(connection failed), и осуществлять реконнект. Смотрите этот [[пример|Пример реконнекта]].
 
 #### Немного о формате ввода-вывода
 Хотя протокол AMI является строковым, драйвер при вводе-выводе работает с ассоциативными массивами. При получении ответа на действие или события все заголовки и их значения приводятся к нижнему регистру, если значение не содержит информацию, для которой важен регистр - например имя пира.
@@ -135,6 +133,61 @@ public function onPbxEvent($session, $event) {
 		else {
 			Controller_PbxEventDispatcher::$handler($this, $session, $event);
 		}
+	}
+}
+?>
+```
+
+#### Пример реконнекта
+```php
+<?php
+class Foo extends AppInstance {
+        // ...
+	public function onInit() {
+		// pbxConnections - array of connections
+		foreach($this->pbxConnections as $addr => $conn) {
+			$pbx_driver_session = $this->pbxDriver->getConnection($addr);
+			if($pbx_driver_session) {
+				$pbx_driver_session->context = $this;
+				//$pbx_driver_session->onError(array($this, 'onPbxError'));
+				$pbx_driver_session->onConnected(array($this, 'onPbxConnected'));
+				$pbx_driver_session->onEvent(array($this, 'onPbxEvent'));
+				$pbx_driver_session->onFinish(array($this, 'onPbxFinish'));
+			}
+			else {
+				$this->runPbxReconnectInterval($pbx_driver_session);
+			}
+		}
+	}
+	// ...
+	public function runPbxReconnectInterval($session) {
+		foreach ($this->queue as &$r) {
+			if($r instanceof PbxReconnector) {
+				if ($r->attrs->addr == $session->addr) {
+					return;
+				}
+			}
+		}
+		$interval = $this->pushRequest(new PbxReconnector($this, $this));
+		$interval->attrs->addr = $session->addr;
+	}
+        // ...
+}
+// ...
+class PbxReconnector extends Request {
+        public $interval = 0.3;
+	
+	public function run() {
+		$pbx_driver_session = $this->appInstance->pbxDriver->getConnection($this->attrs->addr);
+		if($pbx_driver_session) {
+			if($this->appInstance->config->{'pbxreconnectorlogging'}->value) {
+				Daemon::log('Reconnecting to ' . $this->attrs->addr);
+			}
+			$pbx_driver_session->context = $this;
+			$pbx_driver_session->onConnected(array($this->appInstance, 'onPbxConnected'));
+			$pbx_driver_session->onFinish(array($this->appInstance, 'onPbxFinish'));
+		}
+		$this->sleep($this->interval);
 	}
 }
 ?>
