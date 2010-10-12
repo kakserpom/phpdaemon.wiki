@@ -142,7 +142,7 @@ public function onPbxEvent($session, $event) {
 ```php
 <?php
 class Foo extends AppInstance {
-        // ...
+    // ...
 	public function onInit() {
 		// pbxConnections - array of connections
 		foreach($this->pbxConnections as $addr => $conn) {
@@ -160,6 +160,22 @@ class Foo extends AppInstance {
 		}
 	}
 	// ...
+	public function onPbxConnected($session, $status) {
+		if($status) {
+			if($session->context instanceof Controller_Interval_PbxReconnector) {
+				$session->context->finish();
+			}
+			// do something...
+		}
+		else {
+			$this->runPbxReconnectInterval($session);
+		}
+	}
+	// ...
+	public function onPbxFinish($session) {
+		$this->runPbxReconnectInterval($session);
+	}
+	// ...
 	public function runPbxReconnectInterval($session) {
 		foreach ($this->queue as &$r) {
 			if($r instanceof PbxReconnector) {
@@ -171,7 +187,7 @@ class Foo extends AppInstance {
 		$interval = $this->pushRequest(new PbxReconnector($this, $this));
 		$interval->attrs->addr = $session->addr;
 	}
-        // ...
+    // ...
 }
 // ...
 class PbxReconnector extends Request {
