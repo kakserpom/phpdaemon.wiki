@@ -3,7 +3,9 @@ h1. Roadmap
 *Sorted by descending priority:*
 
 Coming soon:
-* Named instances in config file.
+* Fix "bad event call"
+* Inotify support.
+
 * Namespaces
 * Fix network DoS.
 * Redis client.
