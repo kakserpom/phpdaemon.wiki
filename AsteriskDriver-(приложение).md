@@ -39,7 +39,7 @@ $session->context = $this;
 При соединении:
 ```php
 <?php
-$session->onConnected(function($session, $status) {
+$session->onConnected(function(SocketSession $session, $status) {
     // ваш код, в зависимости от соединения
 });
 ?>
@@ -47,7 +47,7 @@ $session->onConnected(function($session, $status) {
 При разрыве: 
 ```php
 <?php
-$session->onFinish(function($session) {
+$session->onFinish(function(SocketSession $session) {
     // возможно запустить интервал реконнекта...
 });
 ?>
@@ -67,7 +67,7 @@ action($action, $callback, array $params = null, array $assertion = null);
 В любом случае для каждой команды вы определяете функцию обратного вызова, в которую будет передан объект сессии соединения и ассоциативный массив пар заголовок-значение ответа. 
 ```php
 <?php
-$session->getSipPeers(function($session, $packet) {
+$session->getSipPeers(function(SocketSession $session, array $packet) {
     // $session->addr содержит адрес соединения
     // $session->context содержит контекст вызова (если был установлен)
     // $packet - это массив пар заголовок-значение ответа
@@ -75,11 +75,11 @@ $session->getSipPeers(function($session, $packet) {
 })
 // или
 $session->getConfig('chan_dahdi.conf', array($this, 'doSomething'));
-public function doSomething($session, $packet) {
+public function doSomething(SocketSession $session, array $packet) {
 
 }
 // или
-$session->action('Ping', function($session, $packet) {
+$session->action('Ping', function(SocketSession $session, array $packet) {
     if($packet['response'] == 'success' && $packet['ping'] == 'pong') {
         // успешно сыграли в пинг-понг
     }    
@@ -91,7 +91,7 @@ $session->redirect(array(
     'Context' => 'internal',
     'Exten' => '116',
     'Priority' => 1
-), function($session, $packet) {
+), function(SocketSession $session, array $packet) {
   // узнаем успешно или нет из ответа сервера содержащегося в ассоциативном массиве $packet
 });
 ?>
@@ -111,7 +111,7 @@ $session->onEvent(array($this, 'onPbxEvent'));
 <?php
 $session->onEvent(array($this, 'onPbxEvent'));
 // db.events.ensureIndex({"event": 1, "addr": 1}, {unique: true});
-public function onPbxEvent($session, $event) {
+public function onPbxEvent(SocketSession $session, array $event) {
 	if(method_exists('Controller_PbxEventDispatcher', "{$event['event']}Handler")) {
 		$handler = "{$event['event']}Handler";
 		if(isset($event['uniqueid']) || isset($event['uniqueid1'])) {
@@ -147,7 +147,7 @@ class Foo extends AppInstance {
 		// pbxConnections - array of connections
 		foreach($this->pbxConnections as $addr => $conn) {
 			$pbx_driver_session = $this->pbxDriver->getConnection($addr);
-			if($pbx_driver_session) {
+			if($pbx_driver_session instanceof SocketSession) {
 				$pbx_driver_session->context = $this;
 				//$pbx_driver_session->onError(array($this, 'onPbxError'));
 				$pbx_driver_session->onConnected(array($this, 'onPbxConnected'));
@@ -160,9 +160,9 @@ class Foo extends AppInstance {
 		}
 	}
 	// ...
-	public function onPbxConnected($session, $status) {
+	public function onPbxConnected(SocketSession $session, $status) {
 		if($status) {
-			if($session->context instanceof Controller_Interval_PbxReconnector) {
+			if($session->context instanceof PbxReconnector) {
 				$session->context->finish();
 			}
 			// do something...
@@ -172,11 +172,11 @@ class Foo extends AppInstance {
 		}
 	}
 	// ...
-	public function onPbxFinish($session) {
+	public function onPbxFinish(SocketSession $session) {
 		$this->runPbxReconnectInterval($session);
 	}
 	// ...
-	public function runPbxReconnectInterval($session) {
+	public function runPbxReconnectInterval(SocketSession $session) {
 		foreach ($this->queue as &$r) {
 			if($r instanceof PbxReconnector) {
 				if ($r->attrs->addr == $session->addr) {
