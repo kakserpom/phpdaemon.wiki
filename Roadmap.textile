@@ -3,7 +3,6 @@ h1. Roadmap
 *Sorted by descending priority:*
 
 Coming soon:
-* Inotify support.
 
 * Namespaces
 * Fix network DoS.
