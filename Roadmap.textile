@@ -4,6 +4,8 @@ h1. Roadmap
 
 Coming soon:
 
+* Deprecation `ipcwstate` config variable.
+
 * Namespaces
 * Fix network DoS.
 * Redis client.
