@@ -177,6 +177,9 @@ class Foo extends AppInstance {
 	}
 	// ...
 	public function runPbxReconnectInterval(SocketSession $session) {
+                if(Daemon::$process->terminated) {
+			return;
+		}
 		foreach ($this->queue as &$r) {
 			if($r instanceof PbxReconnector) {
 				if ($r->attrs->addr == $session->addr) {
