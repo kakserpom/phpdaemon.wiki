@@ -13,7 +13,7 @@ h2. Options
 
 * *server* (_mysql://root@127.0.0.1_)
  What servers to use. Values are delimited by comma.
- Allowed format: mysql://[_username_[:_password_]]@_hostname_[:_port_].
+ Allowed format: mysql://[_username_[:_password_]]@_hostname_[:_port][/default__database]
 
 * *port* (_3306_)
 Default port.
