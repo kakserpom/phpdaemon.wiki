@@ -8,6 +8,7 @@ h2. Table of contents:
 
 * Installation
 ** [[Common way|Installation (common)]]
+** [[CentOS and Fedora Linux|Installation (CentOS and Fedora Linux)]]
 ** [[Gentoo Linux|Installation (Gentoo Linux)]]
 * [[Configuration]]
 * [[Execution Control]]
