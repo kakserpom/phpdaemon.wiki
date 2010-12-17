@@ -5,7 +5,8 @@ h2. Предисловие
 h2. Установка
 
 ```console
-# Installing rpm.polaz.com repository
+ # Installing rpm.polaz.com repository
 rpm -ivh http://rpm.polaz.com/fedora/14/noarch/polaz-release.rpm
+  # Installing phpdaemon
+yum -y install phpdaemon
 ```
-
