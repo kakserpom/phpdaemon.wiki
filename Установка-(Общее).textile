@@ -114,7 +114,7 @@ h3. Рекомендуется установить *runkit*
 
 https://github.com/zenovich/runkit
 
-Установка самого phpDaemon
+h3. Установка самого phpDaemon
 
 ```console
 cd /usr/local
