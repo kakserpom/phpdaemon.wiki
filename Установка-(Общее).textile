@@ -110,6 +110,10 @@ h3. Рекомендуется установить *proctitle*
 pecl install proctitle
 ```
 
+h3. Рекомендуется установить *runkit*
+
+https://github.com/zenovich/runkit
+
 Установка самого phpDaemon
 
 ```console
