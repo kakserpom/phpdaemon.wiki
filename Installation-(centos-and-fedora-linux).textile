@@ -1,6 +1,6 @@
 h2. Introduction
 
-This part of the manual pages was addressed to happy users of RedHat-like systems: CentOS 5 and Fedora 14.
+This part of the manual pages has been addressed to happy users of RedHat-like systems: CentOS 5 and Fedora 14.
 
 h2. Installation
 
