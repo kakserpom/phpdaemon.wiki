@@ -22,4 +22,4 @@ h3. Использование
 
 В вашем приложении вам следует получить объект GearmanClient из @Daemon::$appResolver->getInstanceByAppName('GearmanNode')->client@
 и объект GearmanWorker из @Daemon::$appResolver->getInstanceByAppName('GearmanNode')->worker@.
-Вы можете работать с этими объектами как описано по адресу [php.net/gearman|http://php.net/gearman]].
+Вы можете работать с этими объектами как описано по адресу [[php.net/gearman|http://php.net/gearman]].
