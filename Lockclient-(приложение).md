@@ -45,7 +45,7 @@ $this->LockClient->job('Test',true,
 ```php
 <?php
 Daemon_TimedEvent::add(function($event) use ($appInstance) {
-	$appInstance->LockClient->done(__CLASS__);
+	$appInstance->LockClient->done('Test');
 	$event->finish();
 }, 1e6 * 2);
 ```
