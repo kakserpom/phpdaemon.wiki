@@ -36,7 +36,7 @@ $this->LockClient->job(__CLASS__,true,
 ?>
 ```
 
-Чтобы снять блокировку вызываем метод done() или failed() 
+Чтобы снять блокировку вызываем метод done() или failed(). В примере через две секунды снимается блокировка с успешным завершением работы:
 ```php
 <?php
 Daemon_TimedEvent::add(function($event) use ($appInstance) {
