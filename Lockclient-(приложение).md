@@ -15,6 +15,7 @@ $this->LockClient = Daemon::$appResolver->getInstanceByAppName('LockClient');
 И далее вызвав вызвав метод _job()_, указав в нем идентификатор выполняемой работы и функции обратного вызова.
 ```php
 <?php
+$appInstance = $this;
 $this->LockClient->job(__CLASS__,true,
 	function($jobname) use ($appInstance) {
                 // Работа выполняется в воркере Daemon::$process->pid
@@ -35,6 +36,14 @@ $this->LockClient->job(__CLASS__,true,
 ?>
 ```
 
+Чтобы снять блокировку вызываем метод done() или failed() 
+```php
+<?php
+Daemon_TimedEvent::add(function($event) use ($appInstance) {
+	$appInstance->LockClient->done(__CLASS__);
+	$event->finish();
+}, 1e6 * 2);
+```
 
 
 
