@@ -10,6 +10,7 @@ LockServer {
 ```php
 <?php
 $this->LockClient = Daemon::$appResolver->getInstanceByAppName('LockClient');
+?>
 ```
 И далее вызвав вызвав метод _job()_, указав в нем идентификатор выполняемой работы и функции обратного вызова.
 ```
@@ -31,6 +32,7 @@ $this->LockClient->job(__CLASS__,true,
 		Daemon::$process->log($r);
 	}
 );
+?>
 ```
 
 
