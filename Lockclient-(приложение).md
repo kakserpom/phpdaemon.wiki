@@ -13,7 +13,7 @@ $this->LockClient = Daemon::$appResolver->getInstanceByAppName('LockClient');
 ?>
 ```
 И далее вызвав вызвав метод _job()_, указав в нем идентификатор выполняемой работы и функции обратного вызова.
-```
+```php
 <?php
 $this->LockClient->job(__CLASS__,true,
 	function($jobname) use ($appInstance) {
