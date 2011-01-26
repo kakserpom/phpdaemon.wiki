@@ -16,11 +16,15 @@ $this->LockClient = Daemon::$appResolver->getInstanceByAppName('LockClient');
 ```php
 <?php
 $appInstance = $this;
-$this->LockClient->job(__CLASS__,true,
+$this->LockClient->job('Test',true,
 	function($jobname,$command,$client) use ($appInstance) {
                 // Работа выполняется в воркере Daemon::$process->pid
                 // RUN
 		Daemon::$process->log($jobname);
+                // Test
+		Daemon::$process->log($command);
+                // LockClient
+		Daemon::$process->log(get_class($client));
                 // Можно завершить так:
                 $client->done($jobname);
 	},
