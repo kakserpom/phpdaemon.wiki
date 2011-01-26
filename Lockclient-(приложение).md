@@ -28,8 +28,6 @@ $this->lockClient->job('Test',true,
                 $client->done($jobname);
                 // Можно завершить так:
                 $client->failed($jobname);
-                // Можно завершить так:
-                $appInstance->lockClient->done('Test');
 	},
 	function($jobname,$command,$client) {
                 // Успешно завершена (номер процесса не передается)
