@@ -32,7 +32,7 @@ $this->lockClient->job('Test',true,
                 // Можно завершить так:
                 $client->failed($jobname);
 	},
-	function($jobname,$command,$client) {
+	function($command,$jobname,$client) {
                 // Успешно завершена (номер процесса не передается)
                 // Test
 		Daemon::$process->log($jobname);
@@ -41,7 +41,7 @@ $this->lockClient->job('Test',true,
                 // LockClient
 		Daemon::$process->log(get_class($client));
 	},
-	function($jobname,$command,$client) {
+	function($command,$jobname,$client) {
                 // Завершена с ошибкой (номер процесса не передается)
                 // FAILED
                 Daemon::$process->log($command);
