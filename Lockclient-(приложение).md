@@ -21,7 +21,7 @@ $this->LockClient->job(__CLASS__,true,
                 // Работа выполняется в воркере Daemon::$process->pid
                 // RUN
 		Daemon::$process->log($jobname);
-                Можно завершить так:
+                // Можно завершить так:
                 $client->done($jobname);
 	},
 	function($r) {
