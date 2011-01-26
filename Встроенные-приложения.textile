@@ -19,7 +19,7 @@ h3. Сервера:
 h3. Клиенты:
 
 * [[GearmanNode|GearmanNode (приложение)]]
-* [[LockClient|LockClient (приложение)]]
+* [[LockClient|Lockclient (приложение)]]
 * [[MemcacheClient|MemcacheClient (приложение)]]
 * [[MongoClient|MongoClient (приложение)]]
 * [[MySQLClient|MySQLClient (приложение)]]
