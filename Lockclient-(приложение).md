@@ -9,14 +9,14 @@ LockServer {
 Объект можно получить так:
 ```php
 <?php
-$this->LockClient = Daemon::$appResolver->getInstanceByAppName('LockClient');
+$this->lockClient = Daemon::$appResolver->getInstanceByAppName('LockClient');
 ?>
 ```
 И далее вызвав вызвав метод _job()_, указав в нем идентификатор выполняемой работы и функции обратного вызова.
 ```php
 <?php
 $appInstance = $this;
-$this->LockClient->job('Test',true,
+$this->lockClient->job('Test',true,
 	function($jobname,$command,$client) use ($appInstance) {
                 // Работа выполняется в воркере Daemon::$process->pid
                 // RUN
@@ -29,6 +29,8 @@ $this->LockClient->job('Test',true,
                 $client->done($jobname);
                 // Можно завершить так:
                 $client->failed($jobname);
+                // Можно завершить так:
+                $appInstance->lockClient->done('Test');
 	},
 	function($jobname,$command,$client) {
                 // Успешно завершена (номер процесса не передается)
@@ -55,7 +57,7 @@ $this->LockClient->job('Test',true,
 ```php
 <?php
 Daemon_TimedEvent::add(function($event) use ($appInstance) {
-	$appInstance->LockClient->done('Test');
+	$appInstance->lockClient->done('Test');
 	$event->finish();
 }, 1e6 * 2);
 ```
