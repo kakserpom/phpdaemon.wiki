@@ -21,10 +21,10 @@ $appInstance = $this;
 $this->lockClient->job('Test',true,
 	function($command,$jobname,$client) use ($appInstance) {
                 // Работа выполняется в воркере Daemon::$process->pid
-                // Test
-		Daemon::$process->log($jobname);
                 // RUN
 		Daemon::$process->log($command);
+                // Test
+		Daemon::$process->log($jobname);
                 // LockClient
 		Daemon::$process->log(get_class($client));
                 // Можно завершить так:
