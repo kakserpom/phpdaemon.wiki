@@ -1,5 +1,5 @@
 ### Описание
-Клиент для работы с LockServer. Необходимо добавить в phpd.conf
+Клиент для работы с LockServer. Необходимо добавить в phpd.conf:
 ```
 LockServer {
 	privileged;
@@ -11,7 +11,7 @@ LockServer {
 $this->lockClient = Daemon::$appResolver->getInstanceByAppName('LockClient');
 ?>
 ```
-И далее вызвав вызвав метод _job()_, указав в нем идентификатор выполняемой работы и функции обратного вызова.
+И далее вызвав вызвав метод _job()_, указав в нем идентификатор выполняемой работы и функции обратного вызова:
 ```php
 <?php
 $appInstance = $this;
