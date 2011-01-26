@@ -1,10 +1,9 @@
 ### Описание
-Клиент для работы с LockServer. Необходимо добавить 
+Клиент для работы с LockServer. Необходимо добавить в phpd.conf
 ```
 LockServer {
 	privileged;
 }
-в phpd.conf
 ```
 Объект можно получить так:
 ```php
