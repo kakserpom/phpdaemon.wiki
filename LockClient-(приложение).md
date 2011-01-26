@@ -19,34 +19,34 @@ $this->lockClient = Daemon::$appResolver->getInstanceByAppName('LockClient');
 <?php
 $appInstance = $this;
 $this->lockClient->job('Test',true,
-	function($jobname,$command,$client) use ($appInstance) {
+	function($command,$jobname,$client) use ($appInstance) {
                 // Работа выполняется в воркере Daemon::$process->pid
-                // RUN
-		Daemon::$process->log($jobname);
                 // Test
+		Daemon::$process->log($jobname);
+                // RUN
 		Daemon::$process->log($command);
                 // LockClient
 		Daemon::$process->log(get_class($client));
                 // Можно завершить так:
-                $client->done($command);
+                $client->done($jobname);
                 // Можно завершить так:
-                $client->failed($command);
+                $client->failed($jobname);
 	},
 	function($jobname,$command,$client) {
                 // Успешно завершена (номер процесса не передается)
-                // DONE
-		Daemon::$process->log($jobname);
                 // Test
-		Daemon::$process->log($command);
+		Daemon::$process->log($jobname);
+                // DONE
+                Daemon::$process->log($command);
                 // LockClient
 		Daemon::$process->log(get_class($client));
 	},
 	function($jobname,$command,$client) {
                 // Завершена с ошибкой (номер процесса не передается)
                 // FAILED
-		Daemon::$process->log($jobname);
+                Daemon::$process->log($command);
                 // Test
-		Daemon::$process->log($command);
+		Daemon::$process->log($jobname);
                 // LockClient
 		Daemon::$process->log(get_class($client));
 	}
