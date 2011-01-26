@@ -28,9 +28,9 @@ $this->lockClient->job('Test',true,
                 // LockClient
 		Daemon::$process->log(get_class($client));
                 // Можно завершить так:
-                $client->done($jobname);
+                $client->done($command);
                 // Можно завершить так:
-                $client->failed($jobname);
+                $client->failed($command);
 	},
 	function($jobname,$command,$client) {
                 // Успешно завершена (номер процесса не передается)
