@@ -33,10 +33,10 @@ $this->lockClient->job('Test',true,
                 $client->failed($jobname);
 	},
 	function($command,$jobname,$client) { // Успешно завершена
-                // Test
-		Daemon::$process->log($jobname);
                 // DONE
                 Daemon::$process->log($command);
+                // Test
+		Daemon::$process->log($jobname);
                 // LockClient
 		Daemon::$process->log(get_class($client));
 	},
