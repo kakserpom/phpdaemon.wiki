@@ -1,5 +1,5 @@
 ### Описание
-Это приложение обеспечивает получение информации о состоянии демона по протоколу HTTP аналогично консольной команде `phpd fullstatus`.
+Это приложение обеспечивает получение информации о состоянии phpDaemon по протоколу HTTP, аналогично консольной команде `phpd fullstatus`.
 
 ### Использование
 Необходимо добавить в `conf/phpd.conf`: 
@@ -13,7 +13,7 @@ HTTP {
 }
 ```
 
-Также в `conf/AppResolver.php` в методе `getRequestRoute()` добавить условие для запуска метода `beginRequest()` в приложении ServerStatus. Например, чтобы получить информацию о демоне по адресу http://\<host\>/ServerStatus/:
+Также в `conf/AppResolver.php` в методе `getRequestRoute()` добавить условие для запуска метода `beginRequest()` в приложении ServerStatus. Например, чтобы получить информацию о phpDaemon по адресу http://\<host\>/ServerStatus/:
 ```php 
 <?php
 /**
