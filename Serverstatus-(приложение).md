@@ -1,5 +1,5 @@
 ### Описание
-Это приложение обеспечивает получение информации о состоянии демона по протоколу HTTP. Необходимо добавить в phpd.conf: 
+Это приложение обеспечивает получение информации о состоянии демона по протоколу HTTP. Необходимо добавить в conf/phpd.conf: 
 ```
 ServerStatus {
     enable    1;
@@ -8,6 +8,22 @@ HTTP {
     enable 1;
     privileged;
 }
+```
+Также в conf/AppResolver.php в методе getRequestRoute() добавить условие для запуска метода beginRequest() в приложении ServerStatus. Например, чтобы получить информацию о демоне по адресу http://<host>/ServerStatus/:
+```
+<?php
+/**
+ * Routes incoming request to related application. Method is for overloading.	
+ * @param object Request.
+ * @param object AppInstance of Upstream.
+ * @return string Application's name.
+ */
+public function getRequestRoute($req, $upstream) {
+	if (preg_match('~^/(ServerStatus|Example)/~', $req->attrs->server['DOCUMENT_URI'], $m)) {
+		return $m[1];
+	}
+}
+?>
 ```
 
 Пример ответа:
