@@ -42,3 +42,12 @@ State of workers:
         Wait-init: 0
         Init: 0
 ```
+
+### Примечание
+Если вы используете опцию `--logworkersetstatus`, то соответсвие такое:
+* 1 - idle
+* 2 - busy
+* 3 - shutdown
+* 4 - pre-init
+* 5 - wait-init
+* 6 - init
