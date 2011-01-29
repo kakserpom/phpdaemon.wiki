@@ -1,6 +1,8 @@
 ### Описание
+Клиент для работы с LockServer.
 
-Клиент для работы с LockServer. Необходимо добавить в conf/phpd.conf:
+### Использование
+Необходимо добавить в conf/phpd.conf:
 ```
 LockServer {
 	privileged;
