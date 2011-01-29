@@ -30,14 +30,12 @@ foreach($this->pbxConnections as $addr => $conn) {
 }
 ?>
 ```
-
 Добавляете (композиция) в него текущий контекст соединения посредством:
 ```php
 <?php
 $session->context = $this;
 ?>
 ```
-
 При соединении:
 ```php
 <?php
@@ -46,7 +44,6 @@ $session->onConnected(function(SocketSession $session, $status) {
 });
 ?>
 ```
-
 При разрыве: 
 ```php
 <?php
@@ -55,7 +52,6 @@ $session->onFinish(function(SocketSession $session) {
 });
 ?>
 ```
-
 Предположим у вас несколько серверов Asterisk с которых вы хотите получать события(events) и на которые вы хотите отправлять команды(actions). Так же вы хотите отслеживать падение соединения(connection failed), и осуществлять реконнект. Смотрите пример реконнекта ниже.
 
 #### Немного о формате ввода-вывода
@@ -68,7 +64,6 @@ $session->onFinish(function(SocketSession $session) {
 action($action, $callback, array $params = null, array $assertion = null);
 ?>
 ```
-
 В любом случае для каждой команды вы определяете функцию обратного вызова, в которую будет передан объект сессии соединения и ассоциативный массив пар заголовок-значение ответа. 
 ```php
 <?php
@@ -111,7 +106,6 @@ $session->redirect(array(
 $session->onEvent(array($this, 'onPbxEvent'));
 ?>
 ```
-
 Когда запущено несколько воркеров, чтобы не получилось, что события **канала**(характеризуются наличием уникального идентификатора(uniqueid) канала) кратны количеству воркеров(workers) можно воспользоваться таблицей блокировки. Вот пример, когда в качестве таблицы блокировки используется MongoDB коллекция(collection), которая позволяет ставить уникальный индекс на документ:
 ```php
 <?php
@@ -183,9 +177,6 @@ class Foo extends AppInstance {
 	}
 	// ...
 	public function runPbxReconnectInterval(SocketSession $session) {
-                if(Daemon::$process->terminated) {
-			return;
-		}
 		foreach ($this->queue as &$r) {
 			if($r instanceof PbxReconnector) {
 				if ($r->attrs->addr == $session->addr) {
