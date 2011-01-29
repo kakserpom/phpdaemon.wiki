@@ -32,5 +32,5 @@ h3. Web:
 * [[CGI|CGI (приложение)]]
 * [[FileReader|FileReader (приложение)]]
 * [[InteractivePHP|InteractivePHP (приложение)]]
-* [[ServerStatus|ServerStatus (приложение)]]
+* [[ServerStatus|Serverstatus (приложение)]]
 * [[WebSocketOverCOMET|WebSocketOverCOMET (приложение)]]
