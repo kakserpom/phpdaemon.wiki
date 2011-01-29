@@ -45,9 +45,10 @@ State of workers:
 
 ### Примечание
 Если вы используете опцию `--logworkersetstatus`, то соответсвие такое:
-* 1 - idle
-* 2 - busy
-* 3 - shutdown
-* 4 - pre-init
-* 5 - wait-init
-* 6 - init
+
+* _1_ - idle
+* _2_ - busy
+* _3_ - shutdown
+* _4_ - pre-init
+* _5_ - wait-init
+* _6_ - init
