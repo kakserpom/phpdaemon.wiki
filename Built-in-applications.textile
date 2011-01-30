@@ -9,6 +9,7 @@ h2. Servers:
 * [[WebSocketServer|WebSocketServer (application)]]
 * [[FlashPolicy|FlashPolicy (application)]]
 * [[SocksServer|SocksServer (application)]]
+* [[IPCManager|IPCManager (приложение)]]
 * [[MongoNode|MongoNode (application)]]
 * [[TelnetHoneypot|TelnetHoneypot (application)]]
 * [[LockServer|LockServer (application)]]
