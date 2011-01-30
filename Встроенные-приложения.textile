@@ -9,6 +9,7 @@ h3. Сервера:
 * [[WebSocketServer|WebSocketServer (приложение)]]
 * [[FlashPolicy|FlashPolicy (приложение)]]
 * [[SocksServer|SockesServer (приложение)]]
+* [[IPCManager|IPCManager (приложение)]]
 * [[MongoNode|MongoNode (приложение)]]
 * [[TelnetHoneypot|TelnetHoneypot (приложение)]]
 * [[LockServer|LockServer (приложение)]]
