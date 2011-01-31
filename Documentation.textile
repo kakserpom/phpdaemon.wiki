@@ -47,6 +47,7 @@ h2. Table of contents:
 *** [[ExampleBroadcastCall|ExampleBroadcastCall (application)]]
 *** [[ExampleComplexJob|ExampleComplexJob (application)]]
 *** [[ExampleDeferredEvent|ExampleDeferredEvent (application)]]
+*** [[ExampleLockClient|ExampleLockClient (application)]]
 *** [[ExampleRTEP|ExampleRTEP (application)]]
 *** [[ExampleSandbox|ExampleSandbox (application)]]
 *** [[ExampleWebSocket|ExampleWebSocket (application)]]
