@@ -4,8 +4,6 @@ h3. Описание.
 
 h3. Опции
 
-*Замечание:* всегда используйте префиксx _mod-websocketovercomet-_ перед названием опции.  Пример: _mod-websocketovercomet-enable_.
-
 * *enable* (_0_)
 Включает приложение.
 * *ipc-path* (_/tmp/WsOverComet-%s.sock_)

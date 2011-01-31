@@ -8,8 +8,6 @@ h3. Требования
 
 h3. Опции
 
-*Замечание:* всегда используйте prefix _mod-mysqlclient-_ перед названием опции. Пример: _mod-mysqlclient-enable_.
-
 * *enable* (_0_)
  Включает приложение.
 * *server* (_mysql://root@127.0.0.1_)
