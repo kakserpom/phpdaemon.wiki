@@ -44,6 +44,7 @@ h3. Примеры:
 * [[ExampleBroadcastCall|ExampleBroadcastCall (приложение)]]
 * [[ExampleComplexJob|ExampleComplexJob (приложение)]]
 * [[ExampleDeferredEvent|ExampleDeferredEvent (приложение)]]
+* [[ExampleLockClient|ExampleLockClient (приложение)]]
 * [[ExampleRTEP|ExampleRTEP (приложение)]]
 * [[ExampleSandbox|ExampleSandbox (приложение)]]
 * [[ExampleWebSocket|ExampleWebSocket (приложение)]]
