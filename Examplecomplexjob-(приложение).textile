@@ -1,0 +1,4 @@
+h3. Описание
+Объект класса ComplexJob используется для выполнения функции обратного вызова после асинхронного завершения работы в комплексе предварительно объявленных коллбеков. 
+
+"Ссылка на пример":https://github.com/kakserpom/phpdaemon/blob/master/app-examples/ExampleComplexJob.php
