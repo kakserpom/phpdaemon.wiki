@@ -119,15 +119,15 @@ h3. Установка самого phpDaemon
 ```console
 cd /usr/local
 git clone git://github.com/kakserpom/phpdaemon.git
-chmod +x phpdaemon/bin/phpdaemon
-ln -s /usr/local/phpdaemon/bin/phpdaemon /usr/bin/phpd
+chmod +x phpdaemon/bin/phpd
+ln -s /usr/local/phpdaemon/bin/phpd /usr/bin/phpd
 ```
 
 Для DEBIAN-like:
 
 ```console
 ln -s /usr/bin/phpd /etc/init.d/phpd
-update-rc.d defaults phpd
+update-rc.d phpd defaults
 ```
 
 Стартует демон командой:
