@@ -14,7 +14,7 @@ In first place, you have to make yourapplication.php a default application. You 
 
 h2. Command-line options
 
-You can set these options using phpdaemon.conf.php and override it using command-line like this: --max-workers=1 .
+You can set these options using phpd.conf and override it using command-line like this: --max-workers=1 .
 
 h2. Config file 
 
