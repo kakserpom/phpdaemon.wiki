@@ -1,6 +1,6 @@
 # ExampleWebSocket
 ## Enabling
-If you havn't enabled the `[[WebSocketServer]]`, do so by making a new file in `phpdaemon/conf/conf.d`:
+If you havn't enabled the `[[WebSocketServer|WebSocketServer-(application)]]`, do so by making a new file in `phpdaemon/conf/conf.d`:
 
     WebSocketServer {
         enable 1;
