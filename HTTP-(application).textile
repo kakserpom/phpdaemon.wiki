@@ -38,9 +38,6 @@ h2. Options
 * *sendfile-only-by-command* (_0_)
  If sendfile is 1, enable sendfile behaviour only by FastCGI parameter _USE_SENDFILE_.
 
-* *keep-alive* (_0s_)
- Idle timeout before closing keep-alive connection.
-
 h2. Usage
 
 HTTP server shall try to determine application through _AppResolver_, remember to configure it.
