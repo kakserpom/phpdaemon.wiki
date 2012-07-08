@@ -1,0 +1,54 @@
+[[Назад к оглавлению|Документация]]
+
+h2. Список встроенных приложений
+
+h3. Сервера:
+
+* [[FastCGI|FastCGI (приложение)]]
+* [[HTTP|HTTP (приложение)]]
+* [[WebSocketServer|WebSocketServer (приложение)]]
+* [[FlashPolicy|FlashPolicy (приложение)]]
+* [[SocksServer|SockesServer (приложение)]]
+* [[IPCManager|IPCManager (приложение)]]
+* [[MongoNode|MongoNode (приложение)]]
+* [[TelnetHoneypot|TelnetHoneypot (приложение)]]
+* [[LockServer|LockServer (приложение)]]
+* [[DebugConsole|DebugConsole (приложение)]]
+* [[RTEP|RTEP (приложение)]]
+* [[MySQLProxy|MySQLProxy (приложение)]]
+
+h3. Клиенты:
+
+* [[GearmanNode|GearmanNode (приложение)]]
+* [[LockClient|Lockclient (приложение)]]
+* [[MemcacheClient|MemcacheClient (приложение)]]
+* [[MongoClient|MongoClient (приложение)]]
+* [[MySQLClient|MySQLClient (приложение)]]
+* [[PostgreSQLClient|PostgreSQLClient (приложение)]]
+* [[RTEPClient|RTEPClient (приложение)]]
+* [[AsteriskDriver|AsteriskDriver (приложение)]]
+
+h3. Web:
+
+* [[CGI|CGI (приложение)]]
+* [[FileReader|FileReader (приложение)]]
+* [[InteractivePHP|InteractivePHP (приложение)]]
+* [[ServerStatus|Serverstatus (приложение)]]
+* [[WebSocketOverCOMET|WebSocketOverCOMET (приложение)]]
+
+h3. Примеры:
+
+* [[Example|Example (приложение)]]
+* [[ExampleAsyncProcess|ExampleAsyncProcess (приложение)]]
+* [[ExampleAsyncStream|ExampleAsyncStream (приложение)]]
+* [[ExampleBroadcastCall|ExampleBroadcastCall (приложение)]]
+* [[ExampleComplexJob|ExampleComplexJob (приложение)]]
+* [[ExampleDeferredEvent|ExampleDeferredEvent (приложение)]]
+* [[ExampleLockClient|ExampleLockClient (приложение)]]
+* [[ExampleRTEP|ExampleRTEP (приложение)]]
+* [[ExampleSandbox|ExampleSandbox (приложение)]]
+* [[ExampleWebSocket|ExampleWebSocket (приложение)]]
+* [[ExampleWithMongoDB|ExampleWithMongoDB (приложение)]]
+* [[ExampleWithMySQL|ExampleWithMySQL (приложение)]]
+* [[ExampleComplexJob|ExampleComplexJob (приложение)]]
+* [[ExampleWithPostgreSQL|ExampleWithPostgreSQL (приложение)]]
