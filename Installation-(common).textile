@@ -26,7 +26,7 @@ chmod +x $path/bin/phpd
 
 Make sure that /usr/bin/php linked to PHP 5 CLI. 
 
-Make sure that PHP >= 5.3 compiled with '--enable-pcntl' '--enable-shmop' '--enable-sockets'. 
+Make sure that PHP >= 5.4 compiled with '--enable-pcntl' '--enable-shmop' '--enable-sockets'. 
 For FreeBSD: make sure that PHP compiled with '--enable-ctype'.
 
 ```console
