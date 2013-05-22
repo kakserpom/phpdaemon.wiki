@@ -25,5 +25,5 @@ Create two new files in the /etc/php5/mods-available directory.
         Add two lines to the /opt/phpdaemon/conf/phpd.conf file (after the line that says "max-idle     0;"  
         `pidfile         '/opt/phpdaemon/run/phpd.pid';`  
         `logstorage      '/opt/phpdaemon/log/phpdaemon.log';`
-12. Start it up! `sudo service phpd start`
+12. Start it up! `service phpd start` (as long as you do not try to bind to a port under 1024 you can start/stop phpd as a regular user)  
 13. Check the log file for any errors: `tail -n 150 /opt/phpdaemon/log/phpdaemon.log`
