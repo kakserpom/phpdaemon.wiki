@@ -15,7 +15,7 @@ Create two new files in the /etc/php5/mods-available directory.
 `echo "extension=eio.so" | sudo tee -a /etc/php5/mods-available/eio.ini`  
 `sudo touch /etc/php5/mods-available/event.ini`  
 `echo "; priority=20" | sudo tee -a /etc/php5/mods-available/event.ini`  
-`echo "extension=event.so" | tee -a /etc/php5/mods-available/event.ini`  
+`echo "extension=event.so" | sudo tee -a /etc/php5/mods-available/event.ini`  
 `sudo php5enmod eio event`  
 5. Make a directory to hold the phpdaemon files:  
 `sudo mkdir /opt/phpdaemon`
