@@ -13,7 +13,7 @@ Create two new files in the /etc/php5/mods-available directory.
 `sudo touch /etc/php5/mods-available/eio.ini`  
 `echo "; priority=20" | sudo tee -a /etc/php5/mods-available/eio.ini`
 `echo "extension=eio.so" | sudo tee -a /etc/php5/mods-available/eio.ini`  
-`sudo touch /etc/php5/mods-enabled/event.ini`  
+`sudo touch /etc/php5/mods-available/event.ini`  
 `echo "; priority=20" | sudo tee -a /etc/php5/mods-available/event.ini`  
 `echo "extension=event.so" | tee -a /etc/php5/mods-available/event.ini`  
 `sudo php5enmod eio event`  
@@ -26,7 +26,7 @@ Create two new files in the /etc/php5/mods-available directory.
 8. Copy the Ubuntu init script:  
 `sudo cp /opt/phpdaemon/init-scripts/phpd.ubuntu /etc/init.d/phpd`
 9. Create a basic config file (using the template):  
-`cp /opt/phpdaemon/conf/phpd.conf.exmaple /opt/phpdaemon/conf/phpd.conf`
+`cp /opt/phpdaemon/conf/phpd.conf.example /opt/phpdaemon/conf/phpd.conf`
 10. Create directory to hold logs and the pid file:  
 `mkdir /opt/phpdaemon/{run,log}`
 11. Modify the config file to set the pidfile and log file locations: 
