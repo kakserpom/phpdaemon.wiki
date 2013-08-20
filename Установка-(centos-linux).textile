@@ -8,8 +8,6 @@ h2. Установка
 
 ```console
  # Installing rpm.polaz.com repository
- # Под Федорой:
-rpm -ivh http://rpm.polaz.com/fedora/14/noarch/polaz-release.rpm
  # Под ЦентОС:
 rpm -ivh http://rpm.polaz.com/centos/5/noarch/polaz-release.rpm
   # Installing phpdaemon
