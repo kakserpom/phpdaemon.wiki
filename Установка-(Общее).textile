@@ -24,7 +24,7 @@ h3. Инсталляция и запуск phpDaemon
 
 h3. Установка и конфигурация php
 
-Ссылки: http://daemon.io/download.html
+Ссылки: "http://daemon.io/download.html":http://daemon.io/download.html
 
 Версия интерпретатора php, с которой будет работать phpDaemon, должна быть равной или больше 5.4
 Его необходимо собрать со следующими ключами:
