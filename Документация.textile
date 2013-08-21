@@ -9,7 +9,7 @@ h2. Оглавление:
 
 * Установка
 ** [[Общее|Установка (Общее)]]
-** [[CentOS и Fedora Linux|Установка (CentOS и Fedora Linux)]]
+** [[CentOS и Fedora Linux|Установка (centos linux)]]
 ** [[Gentoo Linux|Установка (gentoo linux)]]
 * [[Конфигурация]]
 * [[Управление выполнением]]
