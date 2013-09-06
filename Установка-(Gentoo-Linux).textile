@@ -1,13 +1,13 @@
-Установить PHPDaemon в Gentoo можно через "специальный оверлей":http://github.com/silentroach/layman-phpdaemon.
+Установить PHPDaemon в Gentoo можно через "специальный оверлей":https://github.com/lexa-uw/gentoo-layman.
 
 Для добавления оверлея необходимо добавить файл с его описанием в layman.cfg:
 
-bc. http://github.com/silentroach/layman-phpdaemon/raw/master/layman.xml
+bc. https://github.com/lexa-uw/gentoo-layman/blob/master/layman.xml
 
 В итоге эта секция файла будет выглядеть примерно так:
 
 bc. overlays  : http://www.gentoo.org/proj/en/overlays/repositories.xml
-            http://github.com/silentroach/layman-phpdaemon/raw/master/layman.xml
+                https://github.com/lexa-uw/gentoo-layman/blob/master/layman.xml
 
 Получаем список доступных оверлеев:
 
