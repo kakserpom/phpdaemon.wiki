@@ -7,7 +7,7 @@ bc. https://github.com/lexa-uw/gentoo-layman/blob/master/layman.xml
 В итоге эта секция файла будет выглядеть примерно так:
 
 bc. overlays  : http://www.gentoo.org/proj/en/overlays/repositories.xml
-                https://github.com/lexa-uw/gentoo-layman/blob/master/layman.xml
+            https://github.com/lexa-uw/gentoo-layman/blob/master/layman.xml
 
 Получаем список доступных оверлеев:
 
