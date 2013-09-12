@@ -8,7 +8,7 @@ h2. Table of contents:
 
 * Installation
 ** [[Common way|Installation (common)]]
-** [[Composer|Composer]]
+** [[Composer|Composer installation]]
 ** [[CentOS and Fedora Linux|Installation (CentOS and Fedora Linux)]]
 ** [[Gentoo Linux|Installation (Gentoo Linux)]]
 ** [[Ubuntu Linux 13.04|Installation Ubuntu 13.04]]
