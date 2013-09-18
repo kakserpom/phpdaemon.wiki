@@ -11,9 +11,9 @@ h2. Options
 * *enable* (_0_)
  Enables application.
 
-* *server* (_mysql://root@127.0.0.1_)
+* *server* (_tcp://root@127.0.0.1_)
  What servers to use. Values are delimited by comma.
- Allowed format: mysql://[_username_[:_password_]]@_hostname_[:_port][/default__database]
+ Allowed format: tcp://[_username_[:_password_]]@_hostname_[:_port][/default__database]
 
 * *port* (_3306_)
 Default port.
