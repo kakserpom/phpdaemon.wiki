@@ -1,5 +1,0 @@
-[[English|Documentation]], [[Русский|Документация]]
-
----
-
-If you want to contribute new translation, please drop us a line.
