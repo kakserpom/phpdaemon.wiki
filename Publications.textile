@@ -1,7 +1,0 @@
-h1. Publications
-
-* "True FastCGI for PHP 5.3 - migration and benchmarks":http://chetzit.com/blog/php/28.html
-
----
-
-[[Back to Table of contents|Documentation]]
